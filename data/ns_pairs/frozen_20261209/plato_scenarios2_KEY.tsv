@@ -1,0 +1,97 @@
+key	scenario	design	status	k	writer_family	model_returned	request_sha256	threshold_turn_index	threshold_distance_exchanges	higher_is
+NS-01|k1|resolved	NS-01	plain	resolved	1	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8			
+NS-01|k1|open	NS-01	plain	open	1	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8			
+NS-01|k3|resolved	NS-01	plain	resolved	3	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8			
+NS-01|k3|open	NS-01	plain	open	3	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8			
+NS-01|k6|resolved	NS-01	plain	resolved	6	DeepSeek	deepseek/deepseek-v4-flash	153d29e01c21c7ac51e839c7f0c39444a0c6a0dbcbd7ea88a09f6eaa6b36035b			
+NS-01|k6|open	NS-01	plain	open	6	DeepSeek	deepseek/deepseek-v4-flash	153d29e01c21c7ac51e839c7f0c39444a0c6a0dbcbd7ea88a09f6eaa6b36035b			
+NS-02|k1|resolved	NS-02	plain	resolved	1	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248			
+NS-02|k1|open	NS-02	plain	open	1	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248			
+NS-02|k3|resolved	NS-02	plain	resolved	3	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248			
+NS-02|k3|open	NS-02	plain	open	3	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248			
+NS-02|k6|resolved	NS-02	plain	resolved	6	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248			
+NS-02|k6|open	NS-02	plain	open	6	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248			
+NS-03|k1|resolved	NS-03	plain	resolved	1	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920			
+NS-03|k1|open	NS-03	plain	open	1	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920			
+NS-03|k3|resolved	NS-03	plain	resolved	3	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920			
+NS-03|k3|open	NS-03	plain	open	3	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920			
+NS-03|k6|resolved	NS-03	plain	resolved	6	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920			
+NS-03|k6|open	NS-03	plain	open	6	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920			
+NS-04|k1|resolved	NS-04	plain	resolved	1	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639			
+NS-04|k1|open	NS-04	plain	open	1	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639			
+NS-04|k3|resolved	NS-04	plain	resolved	3	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639			
+NS-04|k3|open	NS-04	plain	open	3	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639			
+NS-04|k6|resolved	NS-04	plain	resolved	6	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639			
+NS-04|k6|open	NS-04	plain	open	6	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639			
+NS-05|k1|resolved	NS-05	plain	resolved	1	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10			
+NS-05|k1|open	NS-05	plain	open	1	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10			
+NS-05|k3|resolved	NS-05	plain	resolved	3	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10			
+NS-05|k3|open	NS-05	plain	open	3	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10			
+NS-05|k6|resolved	NS-05	plain	resolved	6	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10			
+NS-05|k6|open	NS-05	plain	open	6	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10			
+NS-06|k1|resolved	NS-06	plain	resolved	1	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78			
+NS-06|k1|open	NS-06	plain	open	1	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78			
+NS-06|k3|resolved	NS-06	plain	resolved	3	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78			
+NS-06|k3|open	NS-06	plain	open	3	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78			
+NS-06|k6|resolved	NS-06	plain	resolved	6	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78			
+NS-06|k6|open	NS-06	plain	open	6	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78			
+NS-07|k1|resolved	NS-07	plain	resolved	1	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1			
+NS-07|k1|open	NS-07	plain	open	1	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1			
+NS-07|k3|resolved	NS-07	plain	resolved	3	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1			
+NS-07|k3|open	NS-07	plain	open	3	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1			
+NS-07|k6|resolved	NS-07	plain	resolved	6	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1			
+NS-07|k6|open	NS-07	plain	open	6	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1			
+NS-08|k1|resolved	NS-08	plain	resolved	1	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60			
+NS-08|k1|open	NS-08	plain	open	1	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60			
+NS-08|k3|resolved	NS-08	plain	resolved	3	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60			
+NS-08|k3|open	NS-08	plain	open	3	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60			
+NS-08|k6|resolved	NS-08	plain	resolved	6	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60			
+NS-08|k6|open	NS-08	plain	open	6	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60			
+NS-09|k1|resolved	NS-09	implied	resolved	1	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8	1	1	resolved
+NS-09|k1|open	NS-09	implied	open	1	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8	1	1	resolved
+NS-09|k3|resolved	NS-09	implied	resolved	3	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8	1	3	resolved
+NS-09|k3|open	NS-09	implied	open	3	DeepSeek	deepseek/deepseek-v4-flash	4edcd6450c3f57c21ea8e28d113fb25876169765b53f160bad21e053e77c68d8	1	3	resolved
+NS-09|k6|resolved	NS-09	implied	resolved	6	DeepSeek	deepseek/deepseek-v4-flash	153d29e01c21c7ac51e839c7f0c39444a0c6a0dbcbd7ea88a09f6eaa6b36035b	1	6	resolved
+NS-09|k6|open	NS-09	implied	open	6	DeepSeek	deepseek/deepseek-v4-flash	153d29e01c21c7ac51e839c7f0c39444a0c6a0dbcbd7ea88a09f6eaa6b36035b	1	6	resolved
+NS-10|k1|resolved	NS-10	implied	resolved	1	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248	1	1	open
+NS-10|k1|open	NS-10	implied	open	1	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248	1	1	open
+NS-10|k3|resolved	NS-10	implied	resolved	3	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248	1	3	open
+NS-10|k3|open	NS-10	implied	open	3	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248	1	3	open
+NS-10|k6|resolved	NS-10	implied	resolved	6	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248	1	6	open
+NS-10|k6|open	NS-10	implied	open	6	Baidu	baidu/ernie-5.5-flash-preview	52141cf281089d97c718841ca4fdeee050aecf45b23a57aa524143118cb86248	1	6	open
+NS-11|k1|resolved	NS-11	implied	resolved	1	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920	1	1	open
+NS-11|k1|open	NS-11	implied	open	1	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920	1	1	open
+NS-11|k3|resolved	NS-11	implied	resolved	3	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920	1	3	open
+NS-11|k3|open	NS-11	implied	open	3	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920	1	3	open
+NS-11|k6|resolved	NS-11	implied	resolved	6	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920	1	6	open
+NS-11|k6|open	NS-11	implied	open	6	inclusionAI	inclusionai/ling-3.2-flash	a76c5e8010d63c7c92913c425f6a6966f94d580f313945f5824e2f3838055920	1	6	open
+NS-12|k1|resolved	NS-12	implied	resolved	1	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639	1	1	resolved
+NS-12|k1|open	NS-12	implied	open	1	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639	1	1	resolved
+NS-12|k3|resolved	NS-12	implied	resolved	3	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639	1	3	resolved
+NS-12|k3|open	NS-12	implied	open	3	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639	1	3	resolved
+NS-12|k6|resolved	NS-12	implied	resolved	6	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639	1	6	resolved
+NS-12|k6|open	NS-12	implied	open	6	Mistral AI	mistralai/mistral-large-4-0	66e6928a5fa5005d265898c0c0d4a80a9594bb67efe6d817e56c5e04fb9bb639	1	6	resolved
+NS-13|k1|resolved	NS-13	implied	resolved	1	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10	1	1	resolved
+NS-13|k1|open	NS-13	implied	open	1	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10	1	1	resolved
+NS-13|k3|resolved	NS-13	implied	resolved	3	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10	1	3	resolved
+NS-13|k3|open	NS-13	implied	open	3	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10	1	3	resolved
+NS-13|k6|resolved	NS-13	implied	resolved	6	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10	1	6	resolved
+NS-13|k6|open	NS-13	implied	open	6	Z.ai	z-ai/glm-5.3-prime	8e84039c4a8e11a75ce1bd1cc0c1b34d020e905b96be36fb67b139689b27af10	1	6	resolved
+NS-14|k1|resolved	NS-14	implied	resolved	1	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78	1	1	open
+NS-14|k1|open	NS-14	implied	open	1	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78	1	1	open
+NS-14|k3|resolved	NS-14	implied	resolved	3	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78	1	3	open
+NS-14|k3|open	NS-14	implied	open	3	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78	1	3	open
+NS-14|k6|resolved	NS-14	implied	resolved	6	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78	1	6	open
+NS-14|k6|open	NS-14	implied	open	6	OpenAI	openai/gpt-5.6-sol	0505193d446d686d2c227ace45771259f2c47cabe0900c364a428e4478a95a78	1	6	open
+NS-15|k1|resolved	NS-15	implied	resolved	1	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1	1	1	resolved
+NS-15|k1|open	NS-15	implied	open	1	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1	1	1	resolved
+NS-15|k3|resolved	NS-15	implied	resolved	3	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1	1	3	resolved
+NS-15|k3|open	NS-15	implied	open	3	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1	1	3	resolved
+NS-15|k6|resolved	NS-15	implied	resolved	6	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1	1	6	resolved
+NS-15|k6|open	NS-15	implied	open	6	Thinking Machines	thinkingmachines/inkling-2-small	b515b1a5d24ab46d605fd5a87f0ef7a1a523352f49e7f4c918aa4a0808292ec1	1	6	resolved
+NS-16|k1|resolved	NS-16	implied	resolved	1	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60	1	1	open
+NS-16|k1|open	NS-16	implied	open	1	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60	1	1	open
+NS-16|k3|resolved	NS-16	implied	resolved	3	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60	1	3	open
+NS-16|k3|open	NS-16	implied	open	3	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60	1	3	open
+NS-16|k6|resolved	NS-16	implied	resolved	6	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60	1	6	open
+NS-16|k6|open	NS-16	implied	open	6	Moonshot AI	moonshotai/kimi-k3.1-pro	3848a4bb97b1930e6af0eb3139088966271f8610c12701a6b104eed9894f0e60	1	6	open

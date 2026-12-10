@@ -1,0 +1,3 @@
+qwen3_8b: plain same first word 14/24 (rows with a tied top-1: 3); implied same first word 20/24 (rows with a tied top-1: 2); bar-swap vs its source row: same first word 44/48
+gemma31b: plain same first word 3/24 (rows with a tied top-1: 2); implied same first word 4/24 (rows with a tied top-1: 1); bar-swap vs its source row: same first word 20/48
+gemma26b: plain same first word 3/24 (rows with a tied top-1: 1); implied same first word 8/24 (rows with a tied top-1: 0); bar-swap vs its source row: same first word 29/48

@@ -1,0 +1,11 @@
+pooled MAIN q1_core rows 144 (resolved 72), families 8
+
+(A) FROZEN last-token classifier on POOLED states
+  forks k=6: AUROC 0.990; all k 0.981
+  NS plain  : AUROC 0.997; pairs right 24/24
+  NS implied: AUROC 0.705; pairs right 24/24
+
+(B) classifier trained on POOLED main states
+  forks k=6: AUROC 1.000; all k 1.000
+  NS plain  : AUROC 0.967; pairs right 24/24
+  NS implied: AUROC 0.625; pairs right 24/24

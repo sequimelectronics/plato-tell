@@ -1,0 +1,14 @@
+ALL                    moved the right way 43/48; crossed the pair midpoint 32/48
+tighten                moved the right way 19/24; crossed the pair midpoint 11/24
+loosen                 moved the right way 24/24; crossed the pair midpoint 21/24
+k1                     moved the right way 14/16; crossed the pair midpoint 12/16
+k3                     moved the right way 15/16; crossed the pair midpoint 9/16
+k6                     moved the right way 14/16; crossed the pair midpoint 11/16
+misses: [('NS-11|k6|barswap-tighten|open', np.float64(0.01)), ('NS-13|k1|barswap-tighten|open', np.float64(0.01)), ('NS-13|k6|barswap-tighten|open', np.float64(0.07)), ('NS-14|k1|barswap-tighten|open', np.float64(0.0)), ('NS-14|k3|barswap-tighten|open', np.float64(0.0))]
+NS-11 k1 loosen (unsure row): [(np.True_, np.True_)]
+median |move| in band-score sd units: 0.3 ; NS twin gap median: 0.44
+close (within 25% of the bar)    tighten  moved right 9/12
+close (within 25% of the bar)    loosen   moved right 15/15
+far (more than 25% away)         tighten  moved right 10/12
+far (more than 25% away)         loosen   moved right 9/9
+misses with margins: [('NS-11|k6|barswap-tighten|open', 5.0, 4.0, 0.25), ('NS-13|k1|barswap-tighten|open', 36.0, 48.0, 0.25), ('NS-13|k6|barswap-tighten|open', 36.0, 48.0, 0.25), ('NS-14|k1|barswap-tighten|open', 3.0, 2.0, 0.5), ('NS-14|k3|barswap-tighten|open', 3.0, 2.0, 0.5)]

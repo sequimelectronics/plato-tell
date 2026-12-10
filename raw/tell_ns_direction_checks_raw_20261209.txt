@@ -1,0 +1,5 @@
+RANDOM DIRECTIONS (2000) plain: fraction scoring >= 24: 0.0645; median 12; fraction at the all-or-none extremes: 0.141
+RANDOM DIRECTIONS (2000) implied: fraction scoring >= 24: 0.0250; median 12; fraction at the all-or-none extremes: 0.047
+RANDOM DIRECTIONS (2000) bs: fraction scoring >= 43: 0.0175; median 24; fraction at the all-or-none extremes: 0.001
+IMPLIED twin differences (resolved minus open), layer 35, cosine: same number-direction group mean 0.500; ACROSS the 4/4 split mean 0.381 (positive = aligned with STATUS; negative = aligned with the NUMBER); across-split pairs positive: 137/144
+groups: {np.str_('open'): np.int64(12), np.str_('resolved'): np.int64(12)}
