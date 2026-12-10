@@ -35,7 +35,6 @@ _DEFAULTS = {
     "alpaca_parquet": os.path.join(EXTERNAL, "alpaca_train_dce01c9b08f87459cf36a430d809084718273017.parquet"),
     "laya": os.path.join(EXTERNAL, "laya"),
     "laya_snapshot": os.path.join(EXTERNAL, "laya_snapshot_1c5edc17a7acd8701df6fc341c0d179f1c62c982"),
-    "leak_26b_conversations": os.path.join(EXTERNAL, "leak_26b_conversations.jsonl"),
     # saved readings (see readings/README in the release)
     "r12": os.path.join(READINGS, "gemma4_12b"),
     "qwen_forks_anchors": os.path.join(READINGS, "qwen3_8b", "platos_key_qwen3_8b"),
@@ -43,7 +42,7 @@ _DEFAULTS = {
     "qwen_ns": os.path.join(READINGS, "qwen3_8b", "platos_key_qwen3_8b_ns_barswap_na"),
     "gemma_forks_anchors": os.path.join(READINGS, "gemma4_26b_31b", "forks_anchors"),
     "gemma_logits_forks": os.path.join(READINGS, "gemma4_26b_31b", "forks_logits"),
-    "gemma_ns": os.path.join(READINGS, "gemma4_26b_31b", "ns_barswap"),
+    "gemma_ns": os.path.join(READINGS, "gemma4_26b_31b", "bundle_c"),  # the official NS/bar swap/lab-anchor reads (bundle C)
     "gemma_bundle_c": os.path.join(READINGS, "gemma4_26b_31b", "bundle_c"),
 }
 

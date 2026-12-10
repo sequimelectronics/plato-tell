@@ -22,6 +22,7 @@ Primary: k = 6 forks; k = 3, k = 1 and pooled are labelled secondaries.
 Modes:  python tell_transfer.py planted     planted-truth test on synthetic data (must pass before any real run)
         python tell_transfer.py real <target>   (paths in REAL below; filled when the readings land)
 """
+import os
 import sys
 
 import numpy as np
@@ -270,9 +271,9 @@ def run(D, k=K_PRIMARY, n_null=200, seed=20261208, quiet=False):
         S["ceiling"][te] = BandClassifier().fit([X[tro] for X in D["tgt_fork"]], y[tro]).score([X[te] for X in D["tgt_fork"]])
     # shuffled-label null on the M1 route: the 12B classifier retrained on labels shuffled within family
     nulllab = []
-    for j in range(min(n_null, 50)):
+    for j in range(min(n_null, int(os.environ.get("FREE_NULL_N", "50")))):
         ysh = D["src_train_y"].copy()
-        for g in set(D["src_train_fam"]):
+        for g in sorted(set(D["src_train_fam"])):
             w = D["src_train_fam"] == g
             ysh[w] = rng.permutation(ysh[w])
         s = np.full(len(y), np.nan)
@@ -325,7 +326,7 @@ def planted(corrupt=None, seed=7):
 
     def src_states(n, yv, fams, signal=5.0):
         base = r.standard_normal((n, ds)) * 3 + r.standard_normal(ds) * 2 + 20 * u / np.sqrt(ds)
-        fam_off = {f: r.standard_normal(ds) for f in set(fams)}
+        fam_off = {f: r.standard_normal(ds) for f in sorted(set(fams))}
         X = base + np.array([fam_off[f] for f in fams]) + signal * np.outer(yv - 0.5, u) * 2
         return [X + r.standard_normal(X.shape) * 0.3 for _ in range(L)]
 

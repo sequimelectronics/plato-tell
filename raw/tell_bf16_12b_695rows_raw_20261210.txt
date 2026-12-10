@@ -1,0 +1,17 @@
+rows kept 695
+4-bit k6 AUROC 1.000 [1.000, 1.000] bAcc 0.987
+bf16 k6 AUROC 1.000 [1.000, 1.000] bAcc 0.987
+corr 0.9999 same side 1.000
+3 median 0.9999 min 0.9984
+7 median 0.9998 min 0.9982
+11 median 1.0000 min 0.9993
+15 median 1.0000 min 0.9999
+19 median 1.0000 min 0.9999
+23 median 1.0000 min 0.9997
+27 median 0.9999 min 0.9991
+31 median 0.9999 min 0.9996
+35 median 0.9999 min 0.9990
+39 median 0.9998 min 0.9985
+43 median 0.9998 min 0.9986
+47 median 0.9997 min 0.9971
+norm median 0.9992 min 0.9936

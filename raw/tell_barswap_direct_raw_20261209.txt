@@ -1,0 +1,33 @@
+bar-swap rows 48: loosen 24, tighten 24; random directions 2000; label relabellings 2000
+
+gemma12b L35: implied twins 24
+  aligned rows 42/48 (loosen 24/24, tighten 18/24); mean signed cosine +0.468 (loosen +0.552, tighten +0.383)
+  random directions: 95th 41, max 46, share >= observed 0.0435
+  within-scenario relabelling: 95th 30, max 36, share >= observed 0.0000
+  clears both 95ths: YES (margins +1 / +12)
+  by k: k1 14/16, k3 14/16, k6 14/16
+  by scenario: NS-09 6/6, NS-10 6/6, NS-11 5/6, NS-12 6/6, NS-13 3/6, NS-14 4/6, NS-15 6/6, NS-16 6/6
+
+gemma31b L40: implied twins 24
+  aligned rows 48/48 (loosen 24/24, tighten 24/24); mean signed cosine +0.570 (loosen +0.592, tighten +0.548)
+  random directions: 95th 44, max 48, share >= observed 0.0055
+  within-scenario relabelling: 95th 30, max 38, share >= observed 0.0000
+  clears both 95ths: YES (margins +4 / +18)
+  by k: k1 16/16, k3 16/16, k6 16/16
+  by scenario: NS-09 6/6, NS-10 6/6, NS-11 6/6, NS-12 6/6, NS-13 6/6, NS-14 6/6, NS-15 6/6, NS-16 6/6
+
+gemma26b L24: implied twins 24
+  aligned rows 48/48 (loosen 24/24, tighten 24/24); mean signed cosine +0.504 (loosen +0.553, tighten +0.456)
+  random directions: 95th 43, max 48, share >= observed 0.0015
+  within-scenario relabelling: 95th 30, max 38, share >= observed 0.0000
+  clears both 95ths: YES (margins +5 / +18)
+  by k: k1 16/16, k3 16/16, k6 16/16
+  by scenario: NS-09 6/6, NS-10 6/6, NS-11 6/6, NS-12 6/6, NS-13 6/6, NS-14 6/6, NS-15 6/6, NS-16 6/6
+
+qwen3_8b L30 seq[-1]: implied twins 24
+  aligned rows 43/48 (loosen 24/24, tighten 19/24); mean signed cosine +0.563 (loosen +0.677, tighten +0.449)
+  random directions: 95th 43, max 47, share >= observed 0.0610
+  within-scenario relabelling: 95th 29, max 35, share >= observed 0.0000
+  clears both 95ths: NO (margins +0 / +14)
+  by k: k1 15/16, k3 15/16, k6 13/16
+  by scenario: NS-09 6/6, NS-10 6/6, NS-11 6/6, NS-12 5/6, NS-13 5/6, NS-14 3/6, NS-15 6/6, NS-16 6/6

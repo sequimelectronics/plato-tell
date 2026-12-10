@@ -1,0 +1,5 @@
+bar-swap rows 48; data-matched nulls, 2000 draws each
+gemma12b L35: observed +0.468; PC null 95th +0.281 max +0.439 share>=obs 0.0000; pair null 95th +0.372 max +0.445 share>=obs 0.0000
+gemma31b L40: observed +0.570; PC null 95th +0.341 max +0.567 share>=obs 0.0000; pair null 95th +0.450 max +0.537 share>=obs 0.0000
+gemma26b L24: observed +0.504; PC null 95th +0.308 max +0.515 share>=obs 0.0005; pair null 95th +0.394 max +0.481 share>=obs 0.0000
+qwen3_8b L30 seq[-1]: observed +0.563; PC null 95th +0.331 max +0.558 share>=obs 0.0000; pair null 95th +0.351 max +0.503 share>=obs 0.0000

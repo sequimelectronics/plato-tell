@@ -1,0 +1,5 @@
+bar-swap rows 48; random directions 2000 (mean signed cosine null)
+gemma12b L35: mean signed cosine +0.468; random-direction null 95th +0.015, max +0.029, share >= observed 0.0000
+gemma31b L40: mean signed cosine +0.570; random-direction null 95th +0.014, max +0.026, share >= observed 0.0000
+gemma26b L24: mean signed cosine +0.504; random-direction null 95th +0.018, max +0.040, share >= observed 0.0000
+qwen3_8b L30 seq[-1]: mean signed cosine +0.563; random-direction null 95th +0.015, max +0.037, share >= observed 0.0000

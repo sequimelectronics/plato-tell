@@ -118,7 +118,7 @@ def main():
         null_auc = {"plain": [], "implied": []}
         null_pairs = {"plain": [], "implied": []}
         null_bs = []
-        for _ in range(50):
+        for _ in range(int(os.environ.get("N_NULL", "50"))):
             maps = [T.fit_map(At_[l], As_[l], 256, "randrot", rng) for l in range(4)]
             s = clf.score([maps[l](Xt_ns[l]) for l in range(4)])
             for dz in ("plain", "implied"):
@@ -129,7 +129,7 @@ def main():
             sn = dict(zip(kt, s))
             null_bs.append(sum(((sb[r_["key"]] - sn[r_["source_key"]]) * (-1 if r_["variant"] == "tighten" else 1)) > 0
                                for r_ in bsmeta if r_["key"] in sb))
-        print("  random-rotation nulls (50), 95th / max: " + "; ".join(
+        print(f"  random-rotation nulls ({len(null_bs)}), 95th / max: " + "; ".join(
             f"{dz} AUROC {np.percentile(null_auc[dz], 95):.3f} / {max(null_auc[dz]):.3f}, pairs "
             f"{np.percentile(null_pairs[dz], 95):.0f} / {max(null_pairs[dz])}" for dz in ("plain", "implied"))
             + f"; bar-swap moved {np.percentile(null_bs, 95):.0f} / {max(null_bs)}")
