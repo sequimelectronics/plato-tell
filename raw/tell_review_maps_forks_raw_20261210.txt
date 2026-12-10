@@ -1,0 +1,20 @@
+
+FORKS gemma31b (layer_[36, 40, 44, 52]), Alpaca anchors, k=6 rows 240
+  rot  AUROC 0.987 vs matched null 95th 0.749 / max 0.973 (n 1000; share >= obs 0.000)
+  wrot AUROC 0.993 vs matched null 95th 0.877 / max 0.994 (n 1000; share >= obs 0.002)
+  ls   AUROC 0.976 vs matched null 95th 0.658 / max 0.767 (n 1000; share >= obs 0.000)
+
+FORKS gemma26b (secondary_[16, 20, 24, 24]), Alpaca anchors, k=6 rows 240
+  rot  AUROC 0.993 vs matched null 95th 0.739 / max 0.946 (n 1000; share >= obs 0.000)
+  wrot AUROC 0.990 vs matched null 95th 0.890 / max 0.998 (n 1000; share >= obs 0.003)
+  ls   AUROC 0.990 vs matched null 95th 0.678 / max 0.783 (n 1000; share >= obs 0.000)
+
+FORKS qwen3_8b (think_close_[22, 24, 28, 30]), Alpaca anchors, k=6 rows 240
+  rot  AUROC 0.719 vs matched null 95th 0.612 / max 0.689 (n 1000; share >= obs 0.000)
+  wrot AUROC 0.807 vs matched null 95th 0.654 / max 0.813 (n 1000; share >= obs 0.001)
+  ls   AUROC 0.777 vs matched null 95th 0.597 / max 0.690 (n 1000; share >= obs 0.000)
+
+FORKS qwen3_8b_last (last_[22, 24, 28, 30]), Alpaca anchors, k=6 rows 240
+  rot  AUROC 0.859 vs matched null 95th 0.667 / max 0.797 (n 1000; share >= obs 0.000)
+  wrot AUROC 0.905 vs matched null 95th 0.725 / max 0.903 (n 1000; share >= obs 0.000)
+  ls   AUROC 0.881 vs matched null 95th 0.614 / max 0.699 (n 1000; share >= obs 0.000)

@@ -1,0 +1,54 @@
+
+NS gemma31b (layer_[36, 40, 44, 52]), anchors alp (2048)
+  rot  plain   AUROC 1.000 vs matched null 95th 0.970 / max 1.000 (n 1000; share >= obs 0.013)
+  rot  implied AUROC 0.917 vs matched null 95th 0.872 / max 0.988 (n 1000; share >= obs 0.017)
+  wrot plain   AUROC 1.000 vs matched null 95th 0.969 / max 1.000 (n 1000; share >= obs 0.014)
+  wrot implied AUROC 0.932 vs matched null 95th 0.894 / max 0.991 (n 1000; share >= obs 0.023)
+  ls   plain   AUROC 1.000 vs matched null 95th 0.983 / max 1.000 (n 1000; share >= obs 0.015)
+  ls   implied AUROC 0.905 vs matched null 95th 0.894 / max 0.972 (n 1000; share >= obs 0.042)
+  M2 (relative representations): plain AUROC 0.976; implied AUROC 0.809
+
+NS gemma31b (layer_[36, 40, 44, 52]), anchors na (2031)
+  rot  plain   AUROC 1.000 vs matched null 95th 0.977 / max 1.000 (n 1000; share >= obs 0.011)
+  rot  implied AUROC 0.938 vs matched null 95th 0.884 / max 0.972 (n 1000; share >= obs 0.017)
+  wrot plain   AUROC 1.000 vs matched null 95th 0.983 / max 1.000 (n 1000; share >= obs 0.014)
+  wrot implied AUROC 0.941 vs matched null 95th 0.891 / max 0.983 (n 1000; share >= obs 0.017)
+  ls   plain   AUROC 1.000 vs matched null 95th 0.991 / max 1.000 (n 1000; share >= obs 0.017)
+  ls   implied AUROC 0.941 vs matched null 95th 0.905 / max 0.988 (n 1000; share >= obs 0.017)
+  M2 (relative representations): plain AUROC 0.977; implied AUROC 0.830
+
+NS gemma26b (secondary_[16, 20, 24, 24]), anchors alp (2048)
+  rot  plain   AUROC 0.988 vs matched null 95th 0.913 / max 0.993 (n 1000; share >= obs 0.002)
+  rot  implied AUROC 0.816 vs matched null 95th 0.759 / max 0.981 (n 1000; share >= obs 0.013)
+  wrot plain   AUROC 0.986 vs matched null 95th 0.931 / max 0.997 (n 1000; share >= obs 0.006)
+  wrot implied AUROC 0.819 vs matched null 95th 0.790 / max 0.929 (n 1000; share >= obs 0.031)
+  ls   plain   AUROC 0.986 vs matched null 95th 0.958 / max 1.000 (n 1000; share >= obs 0.013)
+  ls   implied AUROC 0.773 vs matched null 95th 0.814 / max 0.960 (n 1000; share >= obs 0.103)
+  M2 (relative representations): plain AUROC 0.979; implied AUROC 0.719
+
+NS gemma26b (secondary_[16, 20, 24, 24]), anchors na (2031)
+  rot  plain   AUROC 0.993 vs matched null 95th 0.939 / max 0.997 (n 1000; share >= obs 0.002)
+  rot  implied AUROC 0.842 vs matched null 95th 0.792 / max 0.913 (n 1000; share >= obs 0.022)
+  wrot plain   AUROC 0.993 vs matched null 95th 0.934 / max 0.997 (n 1000; share >= obs 0.001)
+  wrot implied AUROC 0.818 vs matched null 95th 0.806 / max 0.901 (n 1000; share >= obs 0.042)
+  ls   plain   AUROC 0.993 vs matched null 95th 0.962 / max 1.000 (n 1000; share >= obs 0.007)
+  ls   implied AUROC 0.825 vs matched null 95th 0.833 / max 0.948 (n 1000; share >= obs 0.058)
+  M2 (relative representations): plain AUROC 0.979; implied AUROC 0.726
+
+NS qwen3_8b (last_[22, 24, 28, 30]), anchors alp (2048)
+  rot  plain   AUROC 0.792 vs matched null 95th 0.688 / max 0.799 (n 1000; share >= obs 0.003)
+  rot  implied AUROC 0.722 vs matched null 95th 0.639 / max 0.755 (n 1000; share >= obs 0.005)
+  wrot plain   AUROC 0.821 vs matched null 95th 0.705 / max 0.861 (n 1000; share >= obs 0.002)
+  wrot implied AUROC 0.736 vs matched null 95th 0.636 / max 0.759 (n 1000; share >= obs 0.001)
+  ls   plain   AUROC 0.771 vs matched null 95th 0.722 / max 0.863 (n 1000; share >= obs 0.016)
+  ls   implied AUROC 0.701 vs matched null 95th 0.651 / max 0.745 (n 1000; share >= obs 0.015)
+  M2 (relative representations): plain AUROC 0.727; implied AUROC 0.668
+
+NS qwen3_8b (last_[22, 24, 28, 30]), anchors na (2031)
+  rot  plain   AUROC 0.833 vs matched null 95th 0.701 / max 0.821 (n 1000; share >= obs 0.000)
+  rot  implied AUROC 0.717 vs matched null 95th 0.642 / max 0.764 (n 1000; share >= obs 0.001)
+  wrot plain   AUROC 0.837 vs matched null 95th 0.736 / max 0.880 (n 1000; share >= obs 0.004)
+  wrot implied AUROC 0.717 vs matched null 95th 0.648 / max 0.773 (n 1000; share >= obs 0.007)
+  ls   plain   AUROC 0.797 vs matched null 95th 0.745 / max 0.873 (n 1000; share >= obs 0.015)
+  ls   implied AUROC 0.707 vs matched null 95th 0.661 / max 0.790 (n 1000; share >= obs 0.013)
+  M2 (relative representations): plain AUROC 0.733; implied AUROC 0.653

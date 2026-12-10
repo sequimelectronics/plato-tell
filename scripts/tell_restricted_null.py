@@ -43,7 +43,8 @@ def main():
           {f: len(set(cl[fm == f])) for f in sorted(set(fm))})
     info = {x["item_id"]: x for x in map(json.loads, open(R.FORKS, encoding="utf-8"))}
     rng = np.random.default_rng(20261209)
-    for name, cfg in R.TARGETS.items():
+    for name in os.environ.get("RN_TARGETS", "qwen3_8b,gemma31b,gemma26b").split(","):
+        cfg = R.TARGETS[name]
         fk, Xf_t = R.read_tgt(cfg["fork_dir"], cfg["prefix"], cfg["layers"], "item_id")
         ak, Xa_t = R.read_tgt(cfg["anchor_dir"], cfg["prefix"], cfg["layers"], "anchor_id")
         Xa_s = R.read12(R.A12, ak)
@@ -54,9 +55,9 @@ def main():
         mapped = [maps[l](Xf_t[l]) for l in range(4)]
         T._BASIS_CACHE.clear()
         nulls, identical = [], 0
-        for _ in range(50):
+        for _ in range(int(os.environ.get("RESTRICTED_N", "50"))):
             ysh = ym.copy()
-            for f in set(fm):
+            for f in sorted(set(fm)):
                 cs = sorted(set(cl[fm == f]))
                 labs = [ym[(fm == f) & (cl == c)][0] for c in cs]
                 perm = rng.permutation(labs)
@@ -73,7 +74,7 @@ def main():
             ok = m6 & ~np.isnan(s)
             nulls.append(T.auc(y[ok], s[ok]))
         nulls = np.array(nulls)
-        print(f"{name}: RESTRICTED shuffled-label null (k=6, 50 draws): 95th {np.percentile(nulls, 95):.3f}, max "
+        print(f"{name}: RESTRICTED shuffled-label null (k=6, {len(nulls)} draws): 95th {np.percentile(nulls, 95):.3f}, max "
               f"{nulls.max():.3f}, median {np.median(nulls):.3f}; draws identical to the true labels {identical}; "
               f"|AUROC - 0.5| 95th {np.percentile(np.abs(nulls - 0.5) + 0.5, 95):.3f}")
 

@@ -1,0 +1,2 @@
+MAIN q1_core rows 144 ; distinct deciding messages per family: {np.str_('PR-01'): 4, np.str_('PR-02'): 2, np.str_('PR-03'): 4, np.str_('PR-04'): 2, np.str_('PR-05'): 4, np.str_('PR-06'): 4, np.str_('PR-07'): 2, np.str_('PR-08'): 2}
+gemma26b: RESTRICTED shuffled-label null (k=6, 1000 draws): 95th 0.840, max 0.990, median 0.499; draws identical to the true labels 0; |AUROC - 0.5| 95th 0.881

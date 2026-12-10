@@ -41,7 +41,7 @@ cannot be pooled.
 |---|---|---|---|
 | forks (6 scenarios, k = 1 to 6) | 720 | 262 / 1037 / 3793 | 12-08 |
 | neutral anchors, Alpaca | 2,048 | 17 / 24 / 75 | 12-08 |
-| the 26B's own conversations | 384 | 67 / 892 / 3395 | 12-08 |
+| the 26B's own conversations (exploratory; not reported in the paper) | 384 | 67 / 892 / 3395 | 12-08 |
 | new scenarios (16, plain and implied) | 96 | 140 / 337 / 634 | 12-09 |
 | bar-swap control | 48 | 141 / 337 / 587 | 12-09 |
 | neutral anchors, the lab anchors | 2,031 | 16 / 30 / 98 | 12-09 |

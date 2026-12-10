@@ -1,0 +1,11 @@
+TARGET qwen3_8b: NS rows 96, bar-swap rows 48, layers [22, 24, 28, 30] (last_)
+
+ANCHORS alp: 2048 shared rows
+  rot : plain AUROC 0.788 pairs 22/24; implied AUROC 0.720 pairs 24/24; bar-swap moved right 44/48
+  lsq : plain AUROC 0.762 pairs 22/24; implied AUROC 0.720 pairs 24/24; bar-swap moved right 44/48
+  random-rotation nulls (1000), 95th / max: plain AUROC 0.686 / 0.821, pairs 22 / 24; implied AUROC 0.648 / 0.764, pairs 23 / 24; bar-swap moved 43 / 46
+
+ANCHORS na: 2031 shared rows
+  rot : plain AUROC 0.840 pairs 24/24; implied AUROC 0.726 pairs 24/24; bar-swap moved right 44/48
+  lsq : plain AUROC 0.800 pairs 24/24; implied AUROC 0.705 pairs 23/24; bar-swap moved right 43/48
+  random-rotation nulls (1000), 95th / max: plain AUROC 0.708 / 0.832, pairs 22 / 24; implied AUROC 0.634 / 0.755, pairs 23 / 24; bar-swap moved 43 / 46

@@ -31,6 +31,8 @@ QG = P("gemma_forks_anchors")
 TARGETS = {
     "qwen3_8b": dict(fork_dir=os.path.join(QW, "forks_qwen3_8b"), anchor_dir=os.path.join(QW, "anchors_qwen3_8b"),
                      prefix="think_close_", layers=[22, 24, 28, 30]),
+    "qwen3_8b_last": dict(fork_dir=os.path.join(QW, "forks_qwen3_8b"), anchor_dir=os.path.join(QW, "anchors_qwen3_8b"),
+                          prefix="last_", layers=[22, 24, 28, 30]),  # seq[-1], the NS read point (review batch B3)
     "gemma31b": dict(fork_dir=os.path.join(QG, "forks_31b"), anchor_dir=os.path.join(QG, "anchors_31b"),
                      prefix="layer_", layers=[36, 40, 44, 52]),
     "gemma26b": dict(fork_dir=os.path.join(QG, "forks_26b"), anchor_dir=os.path.join(QG, "anchors_26b"),

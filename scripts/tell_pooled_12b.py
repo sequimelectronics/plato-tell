@@ -75,16 +75,17 @@ def main():
                     r += int(score[mm & (ys == 1)][0] > score[mm & (ys == 0)][0])
         return f"{r}/{n}"
 
-    for name, sf, ss in (
-        ("(A) FROZEN last-token classifier on POOLED states", frozen.score(Xf), frozen.score(Xs)),
-        ("(B) classifier trained on POOLED main states", None, pooled_all.score(Xs)),
+    for name, (Xtr, ytr, ftr), ss in (
+        ("(A) FROZEN last-token classifier on POOLED states", (Xlm, ylm, flm), frozen.score(Xs)),
+        ("(B) classifier trained on POOLED main states", (Xm, ym, fm), pooled_all.score(Xs)),
     ):
         print(f"\n{name}")
-        if sf is None:  # forks need leave-one-family-out
-            sf = np.full(len(yf), np.nan)
-            for f in sorted(set(ff)):
-                c = T.BandClassifier().fit([X[fm != f] for X in Xm], ym[fm != f])
-                sf[ff == f] = c.score([X[ff == f] for X in Xf])
+        # Forks: leave the tested family out in BOTH lines (the forks share family names with MAIN).
+        # Correction 12-10 (run 50): line (A) first scored the forks with a classifier fit on ALL main families.
+        sf = np.full(len(yf), np.nan)
+        for f in sorted(set(ff)):
+            c = T.BandClassifier().fit([X[ftr != f] for X in Xtr], ytr[ftr != f])
+            sf[ff == f] = c.score([X[ff == f] for X in Xf])
         m6 = kkf == 6
         print(f"  forks k=6: AUROC {roc_auc_score(yf[m6], sf[m6]):.3f}; all k {roc_auc_score(yf, sf):.3f}")
         for dz in ("plain", "implied"):

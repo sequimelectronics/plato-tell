@@ -1,0 +1,3 @@
+qwen3_8b: next-word classifier (PRIMARY): plain 0.807 [0.648, 0.943]; implied 0.714 [0.613, 0.879]
+gemma31b: next-word classifier (PRIMARY): plain 1.000 [1.000, 1.000]; implied 0.970 [0.927, 1.000]
+gemma26b: next-word classifier (PRIMARY): plain 1.000 [1.000, 1.000]; implied 0.943 [0.865, 0.998]
