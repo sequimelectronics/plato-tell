@@ -1,0 +1,4 @@
+gemma12b L35: twins 24; (A) across the 4/4 split: positive 138/144, mean cosine +0.384; (B) all different-scenario pairs: positive 246/252, mean +0.408; same-direction group, different scenarios: mean +0.439
+gemma31b L40: twins 24; (A) across the 4/4 split: positive 142/144, mean cosine +0.485; (B) all different-scenario pairs: positive 250/252, mean +0.479; same-direction group, different scenarios: mean +0.471
+gemma26b L24: twins 24; (A) across the 4/4 split: positive 138/144, mean cosine +0.419; (B) all different-scenario pairs: positive 246/252, mean +0.418; same-direction group, different scenarios: mean +0.416
+qwen3_8b L30 seq[-1]: twins 24; (A) across the 4/4 split: positive 135/144, mean cosine +0.410; (B) all different-scenario pairs: positive 239/252, mean +0.429; same-direction group, different scenarios: mean +0.455

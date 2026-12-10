@@ -1,0 +1,6 @@
+qwen3_8b anchors alp (rot): plain AUROC 0.788 [0.682, 0.906] (8 scenarios, 48 rows); implied AUROC 0.720 [0.630, 0.880] (8 scenarios, 48 rows)
+qwen3_8b anchors na (rot): plain AUROC 0.840 [0.729, 0.984] (8 scenarios, 48 rows); implied AUROC 0.726 [0.632, 0.894] (8 scenarios, 48 rows)
+gemma31b anchors alp (rot): plain AUROC 1.000 [1.000, 1.000] (8 scenarios, 48 rows); implied AUROC 0.901 [0.835, 0.981] (8 scenarios, 48 rows)
+gemma31b anchors na (rot): plain AUROC 1.000 [1.000, 1.000] (8 scenarios, 48 rows); implied AUROC 0.943 [0.882, 1.000] (8 scenarios, 48 rows)
+gemma26b anchors alp (rot): plain AUROC 0.991 [0.969, 1.000] (8 scenarios, 48 rows); implied AUROC 0.826 [0.724, 0.969] (8 scenarios, 48 rows)
+gemma26b anchors na (rot): plain AUROC 0.993 [0.972, 1.000] (8 scenarios, 48 rows); implied AUROC 0.849 [0.745, 0.990] (8 scenarios, 48 rows)

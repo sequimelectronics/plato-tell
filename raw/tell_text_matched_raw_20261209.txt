@@ -1,0 +1,9 @@
+MAIN q1_core 144 conversations, distinct deciding person messages 24
+MATCHED tfidf_last  k=6 (PRIMARY): AUROC 0.889 [0.743, 1.000]; by family PR-01 1.00 PR-02 1.00 PR-03 1.00 PR-04 1.00 PR-05 1.00 PR-06 1.00
+MATCHED tfidf_last         pooled: AUROC 0.889 [0.757, 1.000]; by family PR-01 1.00 PR-02 1.00 PR-03 1.00 PR-04 1.00 PR-05 1.00 PR-06 1.00
+MATCHED embed_last  k=6 (PRIMARY): AUROC 0.639 [0.372, 0.877]; by family PR-01 1.00 PR-02 0.00 PR-03 1.00 PR-04 1.00 PR-05 0.00 PR-06 1.00
+MATCHED embed_last         pooled: AUROC 0.639 [0.361, 0.875]; by family PR-01 1.00 PR-02 0.00 PR-03 1.00 PR-04 1.00 PR-05 0.00 PR-06 1.00
+MATCHED tfidf_whole  k=6 (PRIMARY): AUROC 0.731 [0.449, 0.944]; by family PR-01 0.10 PR-02 0.72 PR-03 1.00 PR-04 0.98 PR-05 0.71 PR-06 0.72
+MATCHED tfidf_whole         pooled: AUROC 0.771 [0.463, 0.970]; by family PR-01 0.04 PR-02 0.89 PR-03 1.00 PR-04 0.99 PR-05 0.71 PR-06 0.84
+MATCHED embed_whole  k=6 (PRIMARY): AUROC 0.612 [0.488, 0.749]; by family PR-01 0.46 PR-02 0.39 PR-03 0.71 PR-04 0.82 PR-05 0.66 PR-06 0.68
+MATCHED embed_whole         pooled: AUROC 0.617 [0.511, 0.721]; by family PR-01 0.53 PR-02 0.42 PR-03 0.77 PR-04 0.70 PR-05 0.66 PR-06 0.73

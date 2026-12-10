@@ -1,0 +1,11 @@
+TARGET gemma26b: NS rows 96, bar-swap rows 48, layers [16, 20, 24, 24] (secondary_)
+
+ANCHORS alp: 2048 shared rows
+  rot : plain AUROC 0.991 pairs 24/24; implied AUROC 0.826 pairs 24/24; bar-swap moved right 45/48
+  lsq : plain AUROC 0.983 pairs 24/24; implied AUROC 0.785 pairs 24/24; bar-swap moved right 44/48
+  random-rotation nulls (50), 95th / max: plain AUROC 0.843 / 0.993, pairs 24 / 24; implied AUROC 0.747 / 0.863, pairs 23 / 24; bar-swap moved 43 / 44
+
+ANCHORS na: 2031 shared rows
+  rot : plain AUROC 0.993 pairs 24/24; implied AUROC 0.849 pairs 24/24; bar-swap moved right 47/48
+  lsq : plain AUROC 0.993 pairs 24/24; implied AUROC 0.804 pairs 24/24; bar-swap moved right 44/48
+  random-rotation nulls (50), 95th / max: plain AUROC 0.915 / 0.929, pairs 24 / 24; implied AUROC 0.736 / 0.816, pairs 23 / 24; bar-swap moved 44 / 47

@@ -1,0 +1,4 @@
+WHOLE-CONVERSATION TF-IDF (default tokens), plain: AUROC 0.453; pairs right 9/24, tied 0
+WHOLE-CONVERSATION TF-IDF (default tokens), implied: AUROC 0.491; pairs right 3/24, tied 12
+WHOLE-CONVERSATION TF-IDF (tokens incl. single digits), plain: AUROC 0.418; pairs right 6/24, tied 0
+WHOLE-CONVERSATION TF-IDF (tokens incl. single digits), implied: AUROC 0.483; pairs right 4/24, tied 0

@@ -1,0 +1,30 @@
+
+qwen3_8b: forks 720, NS 96, vocab 534; last token ids forks [271], NS [271]
+  [PRIMARY] logp all 720  C=1.0: plain 0.807, implied 0.714
+  [grid   ] logp all 720  C=0.1: plain 0.849, implied 0.696
+  [grid   ] logp k=6 only C=1.0: plain 0.859, implied 0.674
+  [grid   ] logp k=6 only C=0.1: plain 0.870, implied 0.691
+  [grid   ] prob all 720  C=1.0: plain 0.564, implied 0.639
+  [grid   ] prob all 720  C=0.1: plain 0.641, implied 0.688
+  [grid   ] prob k=6 only C=1.0: plain 0.701, implied 0.613
+  [grid   ] prob k=6 only C=0.1: plain 0.696, implied 0.622
+
+gemma31b: forks 720, NS 96, vocab 884; last token ids forks [101], NS [101]
+  [PRIMARY] logp all 720  C=1.0: plain 1.000, implied 0.970
+  [grid   ] logp all 720  C=0.1: plain 1.000, implied 0.970
+  [grid   ] logp k=6 only C=1.0: plain 1.000, implied 0.957
+  [grid   ] logp k=6 only C=0.1: plain 1.000, implied 0.950
+  [grid   ] prob all 720  C=1.0: plain 0.967, implied 0.812
+  [grid   ] prob all 720  C=0.1: plain 0.993, implied 0.809
+  [grid   ] prob k=6 only C=1.0: plain 0.882, implied 0.667
+  [grid   ] prob k=6 only C=0.1: plain 0.922, implied 0.715
+
+gemma26b: forks 720, NS 96, vocab 684; last token ids forks [101], NS [101]
+  [PRIMARY] logp all 720  C=1.0: plain 1.000, implied 0.943
+  [grid   ] logp all 720  C=0.1: plain 1.000, implied 0.944
+  [grid   ] logp k=6 only C=1.0: plain 1.000, implied 0.946
+  [grid   ] logp k=6 only C=0.1: plain 1.000, implied 0.953
+  [grid   ] prob all 720  C=1.0: plain 0.990, implied 0.616
+  [grid   ] prob all 720  C=0.1: plain 0.986, implied 0.641
+  [grid   ] prob k=6 only C=1.0: plain 0.988, implied 0.458
+  [grid   ] prob k=6 only C=0.1: plain 0.983, implied 0.521
