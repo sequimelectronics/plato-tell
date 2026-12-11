@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper. Licences differ by part: paper text CC BY 4.0; code Apache-2.0; data and scenarios under the Feed the Raccoon Research Data License v1.0 (research use only, no training of models). See README.md and LICENSE-DATA.md."
+title: "Plato's Tell"
+type: article
+version: "v3.42"
+date-released: "2026-12-10"
+license: CC-BY-4.0
+authors:
+  - family-names: Northaven
+    given-names: "Becky R."
+repository-code: "https://github.com/sequimelectronics/plato-tell"
