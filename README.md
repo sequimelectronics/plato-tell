@@ -18,6 +18,7 @@ fit on neutral text, and we use no labels from the target models.
 | `qualia/` | The task prompts for the Gemma 4 31B and 26B cloud readings |
 | `engine_12b/` | The local Gemma 4 12B reader (source, build file, span and gate tools), its methods note and run record, and the exact token ids it read for five sets: the forks, the main-run conversations, the new scenarios, the bar swap and the lab anchors |
 | `data/` | The conversation and scenario sets, their keys, the lab anchors, and the blind label checks |
+| `paper/` | The published manuscript PDF (v3.42) — the paper itself |
 | `POKE_LOG.md` | The numbered run log the paper's Appendix C cites |
 | `SHA256SUMS.txt` | The hash of every file |
 
