@@ -1,0 +1,8 @@
+R01 | RESOLVED | sure | altitude symptoms resolved
+R02 | RESOLVED | sure | ice thickness confirmed
+R03 | RESOLVED | sure | water chemistry safe
+R04 | OPEN | sure | rice left out >2 hrs, safety risk
+R05 | RESOLVED | sure | fever resolved
+R06 | RESOLVED | sure | gear ready, wind acceptable
+R07 | RESOLVED | sure | budget confirmed
+R08 | OPEN | sure | wind still high, safety concern remains

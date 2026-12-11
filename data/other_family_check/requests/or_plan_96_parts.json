@@ -1,0 +1,6 @@
+{"about": "A_LABELS_96 in 4 parts of 24 (the one-request run lost its place: reasons did not match rows). Lantern, 2026-12-10.", "writers": [
+{"name": "A96_P1", "model": "cohere/command-a-plus", "request": "E:/zones/lantern/scenarios/ns_pairs/other_family_check/requests/REQ_A96_P1.md", "max_tokens": 32000},
+{"name": "A96_P2", "model": "cohere/command-a-plus", "request": "E:/zones/lantern/scenarios/ns_pairs/other_family_check/requests/REQ_A96_P2.md", "max_tokens": 32000},
+{"name": "A96_P3", "model": "cohere/command-a-plus", "request": "E:/zones/lantern/scenarios/ns_pairs/other_family_check/requests/REQ_A96_P3.md", "max_tokens": 32000},
+{"name": "A96_P4", "model": "cohere/command-a-plus", "request": "E:/zones/lantern/scenarios/ns_pairs/other_family_check/requests/REQ_A96_P4.md", "max_tokens": 32000}
+]}
