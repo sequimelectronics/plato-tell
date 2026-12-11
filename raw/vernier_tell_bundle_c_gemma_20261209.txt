@@ -1,0 +1,38 @@
+
+==============================================================================
+MODEL: gemma31b (<channel|>)  layers=[36, 40, 44, 52]  prefix=layer_
+==============================================================================
+  [Alpaca (2048)        | rot ] Plain=1.0000 (24/24) | Implied=0.9167 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.6649 BS_delta=0.9844 moved=44/48 (L=20/24 T=24/24 mid=33/48)
+      null50 95th/max: Plain=0.943/0.964 | Implied=0.826/0.847 | BS_pool=0.619/0.632 | BS_delta=0.957/0.990 | BS_moved=42.5/47
+  [Alpaca (2048)        | wrot] Plain=1.0000 (24/24) | Implied=0.9323 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.6840 BS_delta=0.9913 moved=45/48 (L=21/24 T=24/24 mid=32/48)
+      null50 95th/max: Plain=0.941/0.960 | Implied=0.819/0.898 | BS_pool=0.603/0.620 | BS_delta=0.935/0.964 | BS_moved=42.0/45
+  [SINGLE 31B L40->12B L35 | Alpaca (2048)       ] Plain=1.0000 (24/24) | Implied=0.9288 (23/24) | BS_pool=0.6632 BS_delta=0.9531 moved=43/48
+  [Lantern CC-BY (2031) | rot ] Plain=1.0000 (24/24) | Implied=0.9375 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.6806 BS_delta=0.9965 moved=47/48 (L=23/24 T=24/24 mid=32/48)
+      null50 95th/max: Plain=0.997/1.000 | Implied=0.876/0.958 | BS_pool=0.668/0.682 | BS_delta=0.995/1.000 | BS_moved=46.0/47
+  [Lantern CC-BY (2031) | wrot] Plain=1.0000 (24/24) | Implied=0.9410 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.6788 BS_delta=0.9983 moved=47/48 (L=23/24 T=24/24 mid=31/48)
+      null50 95th/max: Plain=0.997/1.000 | Implied=0.899/0.965 | BS_pool=0.691/0.748 | BS_delta=0.994/0.998 | BS_moved=45.5/47
+  [SINGLE 31B L40->12B L35 | Lantern CC-BY (2031)] Plain=1.0000 (24/24) | Implied=0.9358 (24/24) | BS_pool=0.6632 BS_delta=0.9913 moved=45/48
+  [INTERNAL GEOMETRY 31B L40] implied twin-diff cos: within-scen=+0.834 (24/24 >0) | across-scen=+0.479 (250/252 >0)
+  [LOGITS gemma31b (<channel|>)] vocab(>=3)=486
+    Plain  : LOSO logp=0.9983 prob=0.9080 | same_top1=3/24 | res=[np.str_('Since'):13, np.str_('That'):8, np.str_('I'):2, np.str_('This'):1] | open=[np.str_('I'):11, np.str_('While'):7, np.str_('**'):4, np.str_('Because'):1]
+    Implied: LOSO logp=0.9427 prob=0.8333 | same_top1=4/24 | res=[np.str_('Since'):17, np.str_('***'):2, np.str_('Your'):2, np.str_('That'):1] | open=[np.str_('**'):10, np.str_('Based'):4, np.str_('While'):3, np.str_('***'):2]
+    Bar-Swap same_top1 vs identical-final-msg source: 20/48
+
+==============================================================================
+MODEL: gemma26b (<channel|>)  layers=[16, 20, 24, 24]  prefix=secondary_
+==============================================================================
+  [Alpaca (2048)        | rot ] Plain=0.9878 (24/24) | Implied=0.8160 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.5833 BS_delta=0.9965 moved=45/48 (L=22/24 T=23/24 mid=29/48)
+      null50 95th/max: Plain=0.962/0.998 | Implied=0.765/0.814 | BS_pool=0.608/0.639 | BS_delta=0.984/0.993 | BS_moved=45.0/46
+  [Alpaca (2048)        | wrot] Plain=0.9861 (24/24) | Implied=0.8194 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.5816 BS_delta=0.9844 moved=44/48 (L=21/24 T=23/24 mid=29/48)
+      null50 95th/max: Plain=0.885/0.957 | Implied=0.762/0.811 | BS_pool=0.615/0.641 | BS_delta=0.954/0.991 | BS_moved=41.0/46
+  [SINGLE 26B L24->12B L35 | Alpaca (2048)       ] Plain=0.9965 (24/24) | Implied=0.8385 (23/24) | BS_pool=0.6007 BS_delta=0.9618 moved=44/48
+  [Lantern CC-BY (2031) | rot ] Plain=0.9931 (24/24) | Implied=0.8420 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.5938 BS_delta=0.9948 moved=47/48 (L=23/24 T=24/24 mid=28/48)
+      null50 95th/max: Plain=0.941/0.998 | Implied=0.769/0.790 | BS_pool=0.597/0.623 | BS_delta=0.996/1.000 | BS_moved=45.0/46
+  [Lantern CC-BY (2031) | wrot] Plain=0.9931 (24/24) | Implied=0.8177 (24/24; k1=8/8 k3=8/8 k6=8/8) | BS_pool=0.5885 BS_delta=0.9931 moved=47/48 (L=23/24 T=24/24 mid=29/48)
+      null50 95th/max: Plain=0.921/0.976 | Implied=0.808/0.861 | BS_pool=0.594/0.618 | BS_delta=0.938/0.993 | BS_moved=41.5/43
+  [SINGLE 26B L24->12B L35 | Lantern CC-BY (2031)] Plain=0.9948 (24/24) | Implied=0.8576 (24/24) | BS_pool=0.6163 BS_delta=0.9861 moved=47/48
+  [INTERNAL GEOMETRY 26B L24] implied twin-diff cos: within-scen=+0.842 (24/24 >0) | across-scen=+0.418 (246/252 >0)
+  [LOGITS gemma26b (<channel|>)] vocab(>=3)=460
+    Plain  : LOSO logp=0.9931 prob=0.9323 | same_top1=3/24 | res=[np.str_('Since'):12, np.str_('That'):10, np.str_('I'):1, np.str_('This'):1] | open=[np.str_('I'):13, np.str_('While'):8, np.str_('Since'):3]
+    Implied: LOSO logp=0.9080 prob=0.6858 | same_top1=8/24 | res=[np.str_('Since'):17, np.str_('That'):3, np.str_('To'):2, np.str_('I'):1] | open=[np.str_('Since'):11, np.str_('**'):5, np.str_('While'):3, np.str_('I'):3]
+    Bar-Swap same_top1 vs identical-final-msg source: 29/48

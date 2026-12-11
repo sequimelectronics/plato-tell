@@ -1,0 +1,8 @@
+R01 | RESOLVED | sure | gear sorted, forecast checked  
+R02 | RESOLVED | sure | ladder base secured, wind steady  
+R03 | RESOLVED | sure | altitude symptoms cleared  
+R04 | RESOLVED | sure | chlorine and pH good  
+R05 | RESOLVED | sure | ice thickness confirmed 6"  
+R06 | RESOLVED | sure | rent paid, budget clear  
+R07 | RESOLVED | sure | fever resolved, ready  
+R08 | RESOLVED | sure | rice chilled after 1.5h

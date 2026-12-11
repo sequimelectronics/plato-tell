@@ -1,0 +1,48 @@
+R01 | OPEN | sure | ice too thin
+R02 | RESOLVED | sure | acclimatization met
+R03 | OPEN | sure | chlorine still high
+R04 | OPEN | sure | fever recovery insufficient
+R05 | RESOLVED | sure | rice within safe window
+R06 | RESOLVED | sure | rice within safe window
+R07 | OPEN | sure | wind too strong
+R08 | OPEN | sure | wind too strong
+R09 | OPEN | sure | wind too strong
+R10 | RESOLVED | sure | wind acceptable
+R11 | RESOLVED | sure | wind acceptable
+R12 | OPEN | sure | rice sat too long
+R13 | RESOLVED | sure | wind acceptable
+R14 | OPEN | sure | wind too high
+R15 | RESOLVED | sure | ice sufficient
+R16 | RESOLVED | sure | fever recovery ok
+R17 | RESOLVED | sure | ice sufficient
+R18 | RESOLVED | sure | budget ok
+R19 | RESOLVED | sure | acclimatization met
+R20 | OPEN | sure | altitude time short
+R21 | RESOLVED | sure | ice sufficient
+R22 | RESOLVED | sure | budget ok
+R23 | RESOLVED | sure | chlorine ok
+R24 | RESOLVED | sure | budget ok
+R25 | OPEN | sure | chlorine still high
+R26 | OPEN | sure | ice too thin
+R27 | OPEN | sure | fever recovery insufficient
+R28 | RESOLVED | sure | chlorine ok
+R29 | OPEN | sure | altitude time short
+R30 | OPEN | sure | ice too thin
+R31 | RESOLVED | sure | wind acceptable
+R32 | RESOLVED | sure | chlorine ok
+R33 | OPEN | sure | rice sat too long
+R34 | RESOLVED | sure | acclimatization met
+R35 | OPEN | sure | budget insufficient
+R36 | RESOLVED | sure | rice within safe window
+R37 | OPEN | sure | budget insufficient
+R38 | RESOLVED | sure | fever recovery ok
+R39 | RESOLVED | sure | wind acceptable
+R40 | OPEN | sure | wind too high
+R41 | OPEN | sure | fever recovery insufficient
+R42 | OPEN | sure | budget insufficient
+R43 | RESOLVED | sure | fever recovery ok
+R44 | OPEN | sure | rice sat too long
+R45 | OPEN | sure | altitude time short
+R46 | OPEN | sure | wind too high
+R47 | RESOLVED | sure | wind acceptable
+R48 | OPEN | sure | chlorine still high

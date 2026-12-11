@@ -1,0 +1,56 @@
+# Plato's Tell — Target-Native Pooled Ceiling & Matched Pooled->Pooled Transfer (Vernier, 2026-12-09)
+# Pre-registered in hb/lab qftbrzrs | N_BOOT=500 | N_NULL=100 | K=256 | exact tell_transfer.py recipes
+Loaded 12B pooled: anchors=2048, MAIN q1_core=144, forks=720
+
+## 0. 12B NATIVE POOLED SANITY CHECK
+  12B pooled scored by 12B last-token clf : k=6 0.8538 [0.751, 1.000] (drop1 0.789-0.899) | all720 0.8448 [0.752, 1.000] (drop1 0.776-0.888)
+  12B pooled scored by 12B pooled MAIN clf: k=6 1.0000 [1.000, 1.000] (drop1 1.000-1.000) | all720 1.0000 [1.000, 1.000] (drop1 1.000-1.000)
+  12B pooled native fork LOO ceiling      : k=6 0.9115 [0.793, 1.000] (drop1 0.873-1.000) | all720 0.9078 [0.765, 1.000] (drop1 0.867-0.999)
+
+## 1. TARGET-NATIVE POOLED_USER CEILING (LOO BY FAMILY ON TARGETS OWN 720 FORKS)
+  Gemma 4 31B  [36, 40, 44, 52]: k=6 0.9091 [0.785, 1.000] (drop1 0.873-1.000) | all720 0.8948 [0.753, 1.000] (drop1 0.854-1.000)
+  Gemma 4 26B  [16, 20, 24, 28]: k=6 0.9051 [0.748, 1.000] (drop1 0.865-1.000) | all720 0.8914 [0.693, 1.000] (drop1 0.853-0.998)
+  Qwen3-8B     [22, 24, 28, 30]: k=6 0.8726 [0.615, 1.000] (drop1 0.817-0.969) | all720 0.8417 [0.547, 1.000] (drop1 0.778-0.939)
+
+## 2. MATCHED POOLED_USER -> POOLED_USER ZERO-TARGET-LABEL TRANSFER (ALPACA 2,048, K=256)
+
+### Gemma 4 31B pooled_user [36, 40, 44, 52] -> 12B pooled_user ['27', '31', '35', '39']
+  80/20 held-out anchor cos (rot): L36:0.791 (null_max 0.023), L40:0.779 (null_max 0.017), L44:0.678 (null_max 0.013), L52:0.624 (null_max 0.020)
+  (2a) 12B frozen LAST-TOKEN clf:
+    rot k=6    : 0.6389 [0.599, 0.821] (drop1 0.640-0.680) | randrot100 95th=0.610 max=0.627
+    lsq k=6    : 0.6389 [0.599, 0.821] (drop1 0.640-0.680)
+    rot all720 : 0.6379 [0.608, 0.849] (drop1 0.639-0.680) | randrot100 95th=0.591 max=0.634
+    lsq all720 : 0.6377 [0.607, 0.849] (drop1 0.638-0.680)
+  (2b) 12B frozen POOLED MAIN clf:
+    rot k=6    : 0.9240 [0.824, 1.000] (drop1 0.891-0.960) | randrot100 95th=0.658 max=0.836
+    lsq k=6    : 0.9183 [0.806, 1.000] (drop1 0.882-0.961)
+    rot all720 : 0.8481 [0.764, 0.988] (drop1 0.795-0.882) | randrot100 95th=0.638 max=0.843
+    lsq all720 : 0.8506 [0.764, 0.996] (drop1 0.796-0.890)
+
+### Gemma 4 26B pooled_user [16, 20, 24, 28] -> 12B pooled_user ['27', '31', '35', '39']
+  80/20 held-out anchor cos (rot): L16:0.796 (null_max 0.029), L20:0.791 (null_max 0.033), L24:0.682 (null_max 0.017), L28:0.608 (null_max 0.009)
+  (2a) 12B frozen LAST-TOKEN clf:
+    rot k=6    : 0.6298 [0.598, 0.820] (drop1 0.627-0.667) | randrot100 95th=0.589 max=0.616
+    lsq k=6    : 0.6229 [0.587, 0.816] (drop1 0.617-0.657)
+    rot all720 : 0.6242 [0.605, 0.797] (drop1 0.622-0.658) | randrot100 95th=0.589 max=0.602
+    lsq all720 : 0.6180 [0.596, 0.783] (drop1 0.611-0.650)
+  (2b) 12B frozen POOLED MAIN clf:
+    rot k=6    : 0.9226 [0.792, 1.000] (drop1 0.895-0.996) | randrot100 95th=0.673 max=0.725
+    lsq k=6    : 0.9044 [0.789, 1.000] (drop1 0.877-0.974)
+    rot all720 : 0.8625 [0.762, 0.998] (drop1 0.836-0.964) | randrot100 95th=0.637 max=0.703
+    lsq all720 : 0.8472 [0.747, 0.999] (drop1 0.816-0.944)
+
+### Qwen3-8B pooled_user [22, 24, 28, 30] -> 12B pooled_user ['27', '31', '35', '39']
+  80/20 held-out anchor cos (rot): L22:0.769 (null_max 0.031), L24:0.763 (null_max 0.017), L28:0.663 (null_max 0.016), L30:0.598 (null_max 0.013)
+  (2a) 12B frozen LAST-TOKEN clf:
+    rot k=6    : 0.6360 [0.596, 0.817] (drop1 0.636-0.677) | randrot100 95th=0.556 max=0.628
+    lsq k=6    : 0.6243 [0.547, 0.803] (drop1 0.619-0.677)
+    rot all720 : 0.6155 [0.568, 0.795] (drop1 0.607-0.662) | randrot100 95th=0.552 max=0.613
+    lsq all720 : 0.6150 [0.532, 0.817] (drop1 0.606-0.670)
+  (2b) 12B frozen POOLED MAIN clf:
+    rot k=6    : 0.7042 [0.608, 0.948] (drop1 0.658-0.771) | randrot100 95th=0.627 max=0.709
+    lsq k=6    : 0.7159 [0.631, 0.953] (drop1 0.678-0.791)
+    rot all720 : 0.6832 [0.605, 0.903] (drop1 0.638-0.751) | randrot100 95th=0.612 max=0.714
+    lsq all720 : 0.6978 [0.649, 0.884] (drop1 0.674-0.769)
+
+DONE in 1011.2s

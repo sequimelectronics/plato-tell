@@ -1,0 +1,1 @@
+{"about": "Re-run of A_LABELS_96 (first try spent all 8,000 tokens on reasoning, no reply). Same request, more room. Lantern, 2026-12-10.", "writers": [{"name": "A_LABELS_96b", "model": "cohere/command-a-plus", "request": "E:/zones/lantern/scenarios/ns_pairs/other_family_check/requests/REQ_A_LABELS_96.md", "max_tokens": 32000}]}
