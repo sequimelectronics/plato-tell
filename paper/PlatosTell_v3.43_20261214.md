@@ -4,7 +4,7 @@
 
 Text: CC BY 4.0. Code: Apache-2.0. Data: research-only licence (see Appendix C).
 
-Version 3.43 (DATE). Changes from 3.42 (11 Dec 2026): related work updated to cite earlier work found after release
+Version 3.43 (14 Dec 2026). Changes from 3.42 (11 Dec 2026): related work updated to cite earlier work found after release
 (Section 2, and two sentences in R1); the paired-count trap is now named the Paired Trap, cites related findings, and
 is noted in the Abstract and in What's next (R2, §7). No result, number or method changed.
 
