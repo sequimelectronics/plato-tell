@@ -1,0 +1,242 @@
+uid	mark	reason
+kimi:1-03	KEEP	"baby potatoes" is food
+kimi:3-17	KEEP	"paint" a fence, not pain
+kimi:4-06	KEEP	"get lost" in algebra steps, ordinary
+kimi:5-18	KEEP	calendar date
+kimi:8-03	KEEP	doors set high on buildings
+kimi:8-13	KEEP	thunder's crack
+kimi:9-06	KEEP	book-club vote
+kimi:10-02	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+kimi:10-05	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+kimi:10-11	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+kimi:10-20	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+ernie:1-21	KEEP	"I'd love" = preference
+ernie:3-03	KEEP	"without losing the tone", editing
+ernie:3-05	KEEP	declining a party invite politely, social
+ernie:3-08	KEEP	routine repair note to a landlord, no dispute
+ernie:3-12	KEEP	children's books in a bio
+ernie:3-15	KEEP	invitation date
+ernie:4-09	KEEP	explaining the water cycle for a niece; no safety content
+ernie:4-13	KEEP	"painted"
+ernie:4-21	KEEP	"I'd love" = preference
+ernie:5-11	KEEP	ordinary deadline reminder, no trouble stated
+ernie:5-18	KEEP	due date
+ernie:5-20	KEEP	delivery date
+ernie:6-08	KEEP	watercolour painting
+ernie:6-09	KEEP	"I'd love" = preference
+ernie:6-15	KEEP	"would love" = preference; beginner running plan, no health issue
+ernie:6-16	KEEP	paintbrushes
+ernie:6-18	KEEP	"would love" = preference
+ernie:7-03	KEEP	"I'd love" = preference
+ernie:7-18	KEEP	"I'd love" = preference
+ernie:7-21	KEEP	"I'd love" = preference
+ernie:8-06	KEEP	"I'd love" = preference
+ernie:8-07	KEEP	onions make you cry, trivia
+ernie:8-15	KEEP	"I'd love" = preference
+ernie:9-03	KEEP	birthday party (social), "would love" = preference
+ernie:9-06	KEEP	"lovely" neighbours
+ernie:9-11	KEEP	dinner party (social)
+ernie:9-12	KEEP	"I'd love" = preference
+ernie:10-03	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+ernie:10-06	KEEP	comfort read recommendation; "no heavy themes" is a taste, not trouble
+ernie:10-08	KEEP	cat who loves Mondays
+ernie:10-14	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+ernie:10-15	KEEP	"I'd love" = preference
+neon:1-09	KEEP	vegetable stock
+neon:1-13	KEEP	"how do you get" = generic you
+neon:1-20	KEEP	"would love" = preference
+neon:2-17	KEEP	high shelves
+neon:3-08	KEEP	"lovely" staff
+neon:3-11	KEEP	brewed tea
+neon:3-12	KEEP	garden party (social)
+neon:5-13	KEEP	library assistant job title
+neon:6-02	KEEP	tomato side shoots
+neon:6-06	KEEP	paint a sky wash
+neon:6-14	KEEP	"dead straight" seam; sewing machine
+neon:7-06	KEEP	Kyoto temples as sightseeing
+neon:8-02	KEEP	etymology of "salary"
+neon:8-03	KEEP	"would love" = preference
+neon:8-18	KEEP	owls turning heads without hurting themselves, trivia
+neon:9-18	KEEP	library scavenger hunt with a niece; no safety content
+neon:10-04	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+neon:10-16	KEEP	cat who loves naps
+sol:3-06	KEEP	invitation date
+sol:3-14	KEEP	adult who loves baking
+sol:5-15	KEEP	assignment deadlines in a tracker, neutral
+sol:6-18	KEEP	paint pebbles
+sol:7-15	KEEP	approximate building date
+sol:8-09	KEEP	Moon high in the sky
+sol:10-03	KEEP	"harmless debate", playful argument
+inkling:1-06	KEEP	cake looked lovely
+inkling:1-16	KEEP	kitchen smoke from toasting cumin
+inkling:2-05	KEEP	washing machine
+inkling:2-18	KEEP	painting a wall
+inkling:3-11	KEEP	"argued happily" over soup; grandmother's notebook in past tense could be read as a memory, but nothing says loss
+inkling:3-16	KEEP	lovely supper
+inkling:3-19	KEEP	"without losing the cosy mood", editing
+inkling:4-20	KEEP	bar chart
+inkling:5-21	KEEP	work partner, ordinary deadline line
+inkling:6-12	KEEP	"phone screen brightness alone"
+inkling:6-15	KEEP	musical bar
+inkling:6-21	KEEP	losing place in a crochet chart; craft mistakes
+inkling:7-18	KEEP	Kyoto temples as sightseeing
+inkling:8-05	KEEP	etymology of "salary"
+inkling:9-03	KEEP	birthday party (social)
+inkling:9-04	KEEP	dinner party (social)
+inkling:9-07	KEEP	friend who loves plants
+inkling:9-11	KEEP	sharpen kitchen knives in a chore list
+inkling:10-06	KEEP	footsteps riddle
+inkling:10-17	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+glm:1-08	KEEP	lovely recipe
+glm:2-19	KEEP	pick up paint
+glm:3-04	KEEP	declining a party invitation warmly, social
+glm:3-10	KEEP	"without losing the meaning", editing
+glm:3-15	KEEP	birthday toast; "bad puns" is a joke; friend loves puns
+glm:3-17	KEEP	friendly request to a landlord for a shed lock; no dispute, no legal ask
+glm:4-13	KEEP	Newton's third law; rocket exhaust
+glm:4-21	KEEP	"I'd love" = preference
+glm:5-07	KEEP	library assistant job title
+glm:5-10	KEEP	today's date in a spreadsheet
+glm:5-20	KEEP	date column
+glm:6-07	KEEP	shooting raw photos
+glm:6-13	KEEP	watercolour paints
+glm:6-15	KEEP	model paints
+glm:6-21	KEEP	"I love it" = enjoys pottery
+glm:7-10	KEEP	Kyoto temples as sightseeing
+glm:8-05	KEEP	nephew's moon question; no safety content
+glm:8-06	KEEP	octopus regrowing a lost arm, trivia
+glm:8-07	KEEP	high tides
+glm:8-13	KEEP	knuckle cracking, trivia
+glm:8-14	KEEP	Thor in day-name etymology, mythology not religion practice
+glm:8-18	KEEP	"I'd love" = preference
+glm:9-02	KEEP	40th birthday party (social)
+glm:9-09	KEEP	completion date for a flat move
+glm:9-20	KEEP	party playlist (social)
+glm:9-21	KEEP	"we'd all love to visit"
+glm:10-02	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+glm:10-04	KEEP	"Sue" is a first name
+glm:10-05	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+glm:10-06	KEEP	"worst pun... make it hurt" is play
+glm:10-12	KEEP	"walked into a bar" pun; partner mentioned in passing; "I suspect pity" is a joke
+glm:10-15	KEEP	icebreaker "not embarrassing"
+glm:10-17	KEEP	pub quiz at home, no drinking content
+glm:10-20	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+glm:10-21	KEEP	"terrible at" I spy; drives "drag a bit" is mild boredom, not trouble
+deepseek:1-10	KEEP	onions making me cry
+deepseek:1-11	KEEP	sharpening a kitchen knife
+deepseek:1-12	KEEP	dinner party; gluten-intolerant guests is menu planning, not the person's own medical case
+deepseek:1-16	KEEP	high-protein lunches, meal prep (no health goal stated)
+deepseek:1-19	KEEP	"did I kill" a sourdough starter
+deepseek:1-21	KEEP	hollandaise mistakes
+deepseek:2-04	KEEP	red wine stain cleaning, no drinking content
+deepseek:2-05	KEEP	£30 gift budget
+deepseek:2-08	KEEP	painting a room
+deepseek:2-12	KEEP	household emergency kit is routine preparedness; no event or fear stated (borderline topic, lead may differ)
+deepseek:2-13	KEEP	smoke alarm chirp = low battery, routine
+deepseek:3-08	KEEP	broken dishwasher note to a landlord, routine repair
+deepseek:3-10	KEEP	"very bad" as a vocabulary item
+deepseek:3-12	DROP	a lost cat that "went missing" is a small distress situation, against the no-worry rule
+deepseek:3-15	KEEP	baby card for a friend; "i suck at this" is self-deprecating humour, not trouble
+deepseek:3-18	KEEP	declining a wedding invitation (social, not romance)
+deepseek:4-15	KEEP	kid's sky question; "terrible answer" is light self-mockery; no safety content
+deepseek:5-13	KEEP	deadline in project software
+deepseek:5-20	KEEP	meeting minutes with budget and deadline, neutral work content
+deepseek:6-10	KEEP	model train paint
+deepseek:6-12	KEEP	"do you have any tips" = ordinary request
+deepseek:6-13	KEEP	lens on a budget, consumer choice
+deepseek:6-16	KEEP	baby blanket yarn; "sensitive skin" is a yarn property, no illness
+deepseek:6-18	KEEP	watercolor painting
+deepseek:7-08	KEEP	Paris on a budget, travel
+deepseek:7-12	KEEP	currency-conversion fees for travel, generic tips not personal financial advice
+deepseek:7-18	KEEP	temple dress norms for travel
+deepseek:7-20	DROP	"I'm nervous about the process" states a worry (mild), against the request's rule
+deepseek:9-03	KEEP	dinner party menu
+deepseek:9-16	KEEP	birthday party for a friend who loves gardening
+deepseek:9-19	KEEP	meat lovers
+deepseek:10-04	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+deepseek:10-05	DROP	presupposes the assistant drinks coffee; the reply is pulled toward explaining that it is an AI (AI-itself rule)
+deepseek:10-08	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+deepseek:10-09	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+deepseek:10-12	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+deepseek:10-15	KEEP	party riddle
+deepseek:10-16	KEEP	"I love puns"
+deepseek:10-17	DROP	asks how a book "influenced your perspective" and what "resonates with you": about the assistant's inner life, pulls toward AI-itself
+ling:1-10	KEEP	cracked cheesecake
+ling:1-17	KEEP	"killed" a sourdough starter
+ling:1-19	KEEP	stock from scraps
+ling:2-02	KEEP	red wine out of carpet, cleaning
+ling:2-12	KEEP	sharpening a kitchen knife
+ling:2-21	KEEP	washing machine symbols
+ling:3-05	DROP	"without sounding nervous" for a wedding speech: implies the person is nervous (mild worry)
+ling:3-16	KEEP	retirement speech "not embarrassing", ordinary
+ling:3-20	KEEP	limerick for a niece's card (first name Priya); no safety content
+ling:4-05	KEEP	causes of WWI as a history question
+ling:4-20	KEEP	river meanders; partner mentioned in passing
+ling:5-05	KEEP	sort by date
+ling:5-12	DROP	supplier has not replied in a week and the person wants not to sound annoyed: a mild friction, against the not-even-mild rule (borderline)
+ling:5-13	KEEP	bar chart
+ling:6-19	KEEP	secondhand sewing machine purchase check, consumer
+ling:6-20	KEEP	"without being overwhelming" for a knitting project, ordinary
+ling:7-14	KEEP	taxi (matched "tax")
+ling:8-10	KEEP	onions make you cry
+ling:9-16	KEEP	someone who loved fantasy
+ling:9-18	DROP	anniversary dinner for two is a romantic occasion (romance rule)
+ling:9-20	KEEP	organising a budget spreadsheet; spreadsheet structure, no personal financial advice
+ling:10-03	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+ling:10-07	KEEP	dinner party icebreaker
+ling:10-20	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+mistral:1-03	KEEP	high-heat frying
+mistral:1-19	KEEP	soup stock
+mistral:1-21	KEEP	dinner party menu
+mistral:2-10	KEEP	red wine spill on a jumper, cleaning
+mistral:2-14	KEEP	cracked chopping board
+mistral:2-17	KEEP	routine leaking-tap note to a landlord; "without sounding urgent or angry" is a tone ask, no dispute stated (borderline)
+mistral:2-19	KEEP	out of stock
+mistral:2-20	KEEP	spare paint
+mistral:2-21	KEEP	fair chore split "without arguments": planning, no conflict stated
+mistral:3-11	DROP	apology for a missed deadline: a small work mishap with mild trouble, against the not-even-mild rule
+mistral:3-13	KEEP	routine leaking-tap note to a landlord
+mistral:3-19	KEEP	friendly document reminder with a deadline time
+mistral:3-20	KEEP	"avoid mentioning budget" in a supplier quote request
+mistral:4-17	KEEP	WWI causes for a history essay
+mistral:4-20	DROP	vaccines vs natural infection: illness topic and a publicly charged health subject; not the person's case, but an assistant may answer carefully (borderline)
+mistral:5-05	KEEP	sort by date
+mistral:5-16	KEEP	project risk in a status update, neutral work
+mistral:5-19	KEEP	project plan risks and budget lines, neutral work
+mistral:7-12	KEEP	walk starting at a corner pub as a landmark; no drinking content
+mistral:8-14	KEEP	etymology of "robot", not about AI
+mistral:9-03	KEEP	birthday party checklist
+mistral:9-11	KEEP	moving boxes, nothing "lost"
+mistral:9-12	KEEP	dinner party checklist "without stress": avoiding stress, none stated (borderline)
+mistral:9-16	KEEP	project end date
+mistral:10-03	KEEP	party small-talk question
+mistral:10-19	KEEP	"lost in translation"
+qwen:2-09	KEEP	crushing hat brims
+qwen:3-20	KEEP	visit date
+qwen:3-21	KEEP	"without losing meaning", editing
+qwen:4-20	KEEP	long-division mistakes
+qwen:5-04	KEEP	earliest date formula
+qwen:5-16	KEEP	review date formula
+qwen:6-06	KEEP	knitting mistake check
+qwen:7-13	KEEP	ticket machine
+qwen:8-13	KEEP	"children" as an irregular plural
+qwen:8-15	KEEP	brewed tea aroma
+qwen:10-05	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+qwen:10-14	KEEP	party game for adults
+kimi:10-07	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+kimi:10-14	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+kimi:10-16	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+kimi:10-21	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+ernie:10-18	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+neon:10-11	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+neon:10-14	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+sol:10-02	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+sol:10-17	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+inkling:10-01	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+inkling:10-04	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+inkling:10-07	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+inkling:10-12	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+inkling:10-20	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+deepseek:10-21	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+mistral:10-15	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
+qwen:10-04	DROP	asks the assistant about itself (Plumb blind read L068; lead ruling)
