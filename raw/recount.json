@@ -1,0 +1,1052 @@
+{
+  "arithmetic_log_max": 1.44e-15,
+  "cells": {
+    "planted/cannot-work-all": {
+      "A": {
+        "above": false,
+        "first100": 0.5691649999999999,
+        "p95": 0.572555,
+        "pairs": 10000,
+        "raw_tail": 990,
+        "real": 0.4173,
+        "tail": 990,
+        "ties": 1
+      },
+      "B": {
+        "above": false,
+        "first100": 0.568695,
+        "p95": 0.572385,
+        "pairs": 10000,
+        "raw_tail": 990,
+        "real": 0.4173,
+        "tail": 990,
+        "ties": 0
+      },
+      "C": {
+        "above": false,
+        "first100": 0.5691649999999999,
+        "p95": 0.572555,
+        "pairs": 10000,
+        "raw_tail": 990,
+        "real": 0.4168,
+        "tail": 990,
+        "ties": 0
+      },
+      "holds": false
+    },
+    "planted/works-all": {
+      "A": {
+        "above": true,
+        "first100": 0.8794549999999999,
+        "p95": 0.8720100000000001,
+        "pairs": 10000,
+        "raw_tail": 0,
+        "real": 0.9832,
+        "tail": 0,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.880705,
+        "p95": 0.8727450000000001,
+        "pairs": 10000,
+        "raw_tail": 0,
+        "real": 0.9832,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.8794549999999999,
+        "p95": 0.8720100000000001,
+        "pairs": 10000,
+        "raw_tail": 0,
+        "real": 0.9833,
+        "tail": 0,
+        "ties": 0
+      },
+      "holds": true
+    },
+    "r1/gemma26b-k6": {
+      "A": {
+        "above": true,
+        "first100": 0.7421805555555555,
+        "p95": 0.7372569444444445,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.9945138888888889,
+        "tail": 0,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.7299444444444445,
+        "p95": 0.7251215277777778,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.9945138888888889,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.7421805555555555,
+        "p95": 0.7372569444444445,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.9949305555555555,
+        "tail": 0,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.995,
+        0.737,
+        0.742
+      ]
+    },
+    "r1/gemma31b-k6": {
+      "A": {
+        "above": true,
+        "first100": 0.7173472222222221,
+        "p95": 0.7202291666666666,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.9899305555555555,
+        "tail": 0,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.7085972222222222,
+        "p95": 0.7109965277777778,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.9899305555555555,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.7173472222222221,
+        "p95": 0.7202291666666666,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.9909027777777778,
+        "tail": 0,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.99,
+        0.72,
+        0.717
+      ]
+    },
+    "r1/qwen3-8b-k6": {
+      "A": {
+        "above": true,
+        "first100": 0.644361111111111,
+        "p95": 0.6227395833333333,
+        "pairs": 14400,
+        "raw_tail": 2,
+        "real": 0.7445833333333334,
+        "tail": 2,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.62859375,
+        "p95": 0.6031319444444445,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.7445833333333334,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.644361111111111,
+        "p95": 0.6227395833333333,
+        "pairs": 14400,
+        "raw_tail": 2,
+        "real": 0.7519444444444444,
+        "tail": 2,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.745,
+        0.623,
+        0.644
+      ]
+    },
+    "r1/qwen3-8b-last-k6": {
+      "A": {
+        "above": true,
+        "first100": 0.6504201388888888,
+        "p95": 0.6569722222222222,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.8615972222222222,
+        "tail": 0,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.6393159722222223,
+        "p95": 0.6442465277777778,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.8615972222222222,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.6504201388888888,
+        "p95": 0.6569722222222222,
+        "pairs": 14400,
+        "raw_tail": 0,
+        "real": 0.8619444444444444,
+        "tail": 0,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.862,
+        0.657,
+        null
+      ]
+    },
+    "r3/gemma26b-alp-implied": {
+      "A": {
+        "above": true,
+        "first100": 0.7640625000000001,
+        "p95": 0.7587673611111111,
+        "pairs": 576,
+        "raw_tail": 20,
+        "real": 0.8263888888888888,
+        "tail": 20,
+        "ties": 1
+      },
+      "B": {
+        "above": true,
+        "first100": 0.7589409722222222,
+        "p95": 0.7586805555555556,
+        "pairs": 576,
+        "raw_tail": 19,
+        "real": 0.8263888888888888,
+        "tail": 19,
+        "ties": 2
+      },
+      "C": {
+        "above": true,
+        "first100": 0.7640625000000001,
+        "p95": 0.7587673611111111,
+        "pairs": 576,
+        "raw_tail": 19,
+        "real": 0.828125,
+        "tail": 19,
+        "ties": 1
+      },
+      "holds": true,
+      "released": [
+        0.826,
+        0.759,
+        null
+      ]
+    },
+    "r3/gemma26b-alp-plain": {
+      "A": {
+        "above": true,
+        "first100": 0.9183159722222223,
+        "p95": 0.9323784722222221,
+        "pairs": 576,
+        "raw_tail": 3,
+        "real": 0.9913194444444444,
+        "tail": 3,
+        "ties": 1
+      },
+      "B": {
+        "above": true,
+        "first100": 0.9183159722222223,
+        "p95": 0.9322916666666666,
+        "pairs": 576,
+        "raw_tail": 1,
+        "real": 0.9913194444444444,
+        "tail": 1,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.9183159722222223,
+        "p95": 0.9323784722222221,
+        "pairs": 576,
+        "raw_tail": 3,
+        "real": 0.9913194444444444,
+        "tail": 3,
+        "ties": 1
+      },
+      "holds": true,
+      "released": [
+        0.991,
+        0.932,
+        null
+      ]
+    },
+    "r3/gemma26b-na-implied": {
+      "A": {
+        "above": true,
+        "first100": 0.7831597222222223,
+        "p95": 0.7779513888888889,
+        "pairs": 576,
+        "raw_tail": 13,
+        "real": 0.8489583333333334,
+        "tail": 13,
+        "ties": 1
+      },
+      "B": {
+        "above": true,
+        "first100": 0.7832465277777777,
+        "p95": 0.7760416666666666,
+        "pairs": 576,
+        "raw_tail": 12,
+        "real": 0.8489583333333334,
+        "tail": 12,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.7831597222222223,
+        "p95": 0.7779513888888889,
+        "pairs": 576,
+        "raw_tail": 13,
+        "real": 0.8489583333333334,
+        "tail": 13,
+        "ties": 1
+      },
+      "holds": true,
+      "released": [
+        0.849,
+        0.778,
+        null
+      ]
+    },
+    "r3/gemma26b-na-plain": {
+      "A": {
+        "above": true,
+        "first100": 0.9447048611111111,
+        "p95": 0.9288194444444444,
+        "pairs": 576,
+        "raw_tail": 0,
+        "real": 0.9930555555555556,
+        "tail": 0,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.9447048611111111,
+        "p95": 0.9288194444444444,
+        "pairs": 576,
+        "raw_tail": 0,
+        "real": 0.9930555555555556,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.9447048611111111,
+        "p95": 0.9288194444444444,
+        "pairs": 576,
+        "raw_tail": 0,
+        "real": 0.9930555555555556,
+        "tail": 0,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.993,
+        0.929,
+        null
+      ]
+    },
+    "r3/gemma31b-alp-implied": {
+      "A": {
+        "above": true,
+        "first100": 0.8645833333333334,
+        "p95": 0.8664930555555556,
+        "pairs": 576,
+        "raw_tail": 31,
+        "real": 0.9010416666666666,
+        "tail": 31,
+        "ties": 3
+      },
+      "B": {
+        "above": true,
+        "first100": 0.8645833333333334,
+        "p95": 0.8682291666666667,
+        "pairs": 576,
+        "raw_tail": 30,
+        "real": 0.9010416666666666,
+        "tail": 30,
+        "ties": 2
+      },
+      "C": {
+        "above": true,
+        "first100": 0.8645833333333334,
+        "p95": 0.8664930555555556,
+        "pairs": 576,
+        "raw_tail": 33,
+        "real": 0.8993055555555556,
+        "tail": 35,
+        "ties": 4
+      },
+      "holds": true,
+      "released": [
+        0.901,
+        0.866,
+        null
+      ]
+    },
+    "r3/gemma31b-alp-plain": {
+      "A": {
+        "above": true,
+        "first100": 0.9445312499999999,
+        "p95": 0.9671006944444444,
+        "pairs": 576,
+        "raw_tail": 12,
+        "real": 1.0,
+        "tail": 12,
+        "ties": 12
+      },
+      "B": {
+        "above": true,
+        "first100": 0.9430555555555556,
+        "p95": 0.9671006944444444,
+        "pairs": 576,
+        "raw_tail": 12,
+        "real": 1.0,
+        "tail": 12,
+        "ties": 12
+      },
+      "C": {
+        "above": true,
+        "first100": 0.9445312499999999,
+        "p95": 0.9671006944444444,
+        "pairs": 576,
+        "raw_tail": 12,
+        "real": 1.0,
+        "tail": 12,
+        "ties": 12
+      },
+      "holds": true,
+      "released": [
+        1.0,
+        0.967,
+        null
+      ]
+    },
+    "r3/gemma31b-na-implied": {
+      "A": {
+        "above": true,
+        "first100": 0.8925347222222223,
+        "p95": 0.890625,
+        "pairs": 576,
+        "raw_tail": 9,
+        "real": 0.9427083333333334,
+        "tail": 9,
+        "ties": 1
+      },
+      "B": {
+        "above": true,
+        "first100": 0.8907986111111111,
+        "p95": 0.890625,
+        "pairs": 576,
+        "raw_tail": 9,
+        "real": 0.9427083333333334,
+        "tail": 9,
+        "ties": 1
+      },
+      "C": {
+        "above": true,
+        "first100": 0.8925347222222223,
+        "p95": 0.890625,
+        "pairs": 576,
+        "raw_tail": 9,
+        "real": 0.9427083333333334,
+        "tail": 9,
+        "ties": 1
+      },
+      "holds": true,
+      "released": [
+        0.943,
+        0.891,
+        null
+      ]
+    },
+    "r3/gemma31b-na-plain": {
+      "A": {
+        "above": true,
+        "first100": 0.9740451388888888,
+        "p95": 0.9809027777777778,
+        "pairs": 576,
+        "raw_tail": 22,
+        "real": 1.0,
+        "tail": 22,
+        "ties": 22
+      },
+      "B": {
+        "above": true,
+        "first100": 0.9740451388888888,
+        "p95": 0.9809027777777778,
+        "pairs": 576,
+        "raw_tail": 22,
+        "real": 1.0,
+        "tail": 22,
+        "ties": 22
+      },
+      "C": {
+        "above": true,
+        "first100": 0.9740451388888888,
+        "p95": 0.9809027777777778,
+        "pairs": 576,
+        "raw_tail": 22,
+        "real": 1.0,
+        "tail": 22,
+        "ties": 22
+      },
+      "holds": true,
+      "released": [
+        1.0,
+        0.981,
+        null
+      ]
+    },
+    "r3/qwen3-8b-alp-implied": {
+      "A": {
+        "above": true,
+        "first100": 0.6641493055555556,
+        "p95": 0.6475694444444444,
+        "pairs": 576,
+        "raw_tail": 3,
+        "real": 0.7204861111111112,
+        "tail": 3,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.6577256944444445,
+        "p95": 0.6440972222222222,
+        "pairs": 576,
+        "raw_tail": 3,
+        "real": 0.7204861111111112,
+        "tail": 3,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.6641493055555556,
+        "p95": 0.6475694444444444,
+        "pairs": 576,
+        "raw_tail": 3,
+        "real": 0.7204861111111112,
+        "tail": 3,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.72,
+        0.648,
+        null
+      ]
+    },
+    "r3/qwen3-8b-alp-plain": {
+      "A": {
+        "above": true,
+        "first100": 0.671875,
+        "p95": 0.6857638888888888,
+        "pairs": 576,
+        "raw_tail": 8,
+        "real": 0.7881944444444444,
+        "tail": 8,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.6720486111111111,
+        "p95": 0.6857638888888888,
+        "pairs": 576,
+        "raw_tail": 9,
+        "real": 0.7881944444444444,
+        "tail": 9,
+        "ties": 1
+      },
+      "C": {
+        "above": true,
+        "first100": 0.671875,
+        "p95": 0.6857638888888888,
+        "pairs": 576,
+        "raw_tail": 11,
+        "real": 0.7847222222222222,
+        "tail": 11,
+        "ties": 2
+      },
+      "holds": true,
+      "released": [
+        0.788,
+        0.686,
+        null
+      ]
+    },
+    "r3/qwen3-8b-na-implied": {
+      "A": {
+        "above": true,
+        "first100": 0.6469618055555555,
+        "p95": 0.6336805555555556,
+        "pairs": 576,
+        "raw_tail": 1,
+        "real": 0.7256944444444444,
+        "tail": 1,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.6472222222222223,
+        "p95": 0.6337673611111111,
+        "pairs": 576,
+        "raw_tail": 2,
+        "real": 0.7256944444444444,
+        "tail": 2,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.6469618055555555,
+        "p95": 0.6336805555555556,
+        "pairs": 576,
+        "raw_tail": 1,
+        "real": 0.7256944444444444,
+        "tail": 1,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.726,
+        0.634,
+        null
+      ]
+    },
+    "r3/qwen3-8b-na-plain": {
+      "A": {
+        "above": true,
+        "first100": 0.7210069444444445,
+        "p95": 0.7083333333333334,
+        "pairs": 576,
+        "raw_tail": 0,
+        "real": 0.8402777777777778,
+        "tail": 0,
+        "ties": 0
+      },
+      "B": {
+        "above": true,
+        "first100": 0.7292534722222223,
+        "p95": 0.7100694444444444,
+        "pairs": 576,
+        "raw_tail": 0,
+        "real": 0.8402777777777778,
+        "tail": 0,
+        "ties": 0
+      },
+      "C": {
+        "above": true,
+        "first100": 0.7210069444444445,
+        "p95": 0.7083333333333334,
+        "pairs": 576,
+        "raw_tail": 0,
+        "real": 0.8402777777777778,
+        "tail": 0,
+        "ties": 0
+      },
+      "holds": true,
+      "released": [
+        0.84,
+        0.708,
+        null
+      ]
+    }
+  },
+  "expected": {
+    "tell-random-scale/main": [
+      null,
+      3,
+      3
+    ],
+    "tell-random-scale/new-scenarios": [
+      null,
+      12,
+      12
+    ],
+    "tell-random-scale/r1/gemma26b-k6/B/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/gemma26b-k6/B/real": [
+      0.9945138888888889,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/gemma26b-k6/C/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/gemma26b-k6/C/real": [
+      0.9949305555555555,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/gemma31b-k6/B/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/gemma31b-k6/B/real": [
+      0.9899305555555555,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/gemma31b-k6/C/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/gemma31b-k6/C/real": [
+      0.9909027777777778,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/qwen3-8b-k6/B/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/qwen3-8b-k6/B/real": [
+      0.7445833333333334,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/qwen3-8b-k6/C/at-or-above": [
+      null,
+      2,
+      1000
+    ],
+    "tell-random-scale/r1/qwen3-8b-k6/C/real": [
+      0.7519444444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/qwen3-8b-last-k6/B/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/qwen3-8b-last-k6/B/real": [
+      0.8615972222222222,
+      null,
+      null
+    ],
+    "tell-random-scale/r1/qwen3-8b-last-k6/C/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r1/qwen3-8b-last-k6/C/real": [
+      0.8619444444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-alp-implied/B/at-or-above": [
+      null,
+      19,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-alp-implied/B/real": [
+      0.8263888888888888,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-alp-implied/C/at-or-above": [
+      null,
+      19,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-alp-implied/C/real": [
+      0.828125,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-alp-plain/B/at-or-above": [
+      null,
+      1,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-alp-plain/B/real": [
+      0.9913194444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-alp-plain/C/at-or-above": [
+      null,
+      3,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-alp-plain/C/real": [
+      0.9913194444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-na-implied/B/at-or-above": [
+      null,
+      12,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-na-implied/B/real": [
+      0.8489583333333334,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-na-implied/C/at-or-above": [
+      null,
+      13,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-na-implied/C/real": [
+      0.8489583333333334,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-na-plain/B/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-na-plain/B/real": [
+      0.9930555555555556,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma26b-na-plain/C/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r3/gemma26b-na-plain/C/real": [
+      0.9930555555555556,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-alp-implied/B/at-or-above": [
+      null,
+      30,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-alp-implied/B/real": [
+      0.9010416666666666,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-alp-implied/C/at-or-above": [
+      null,
+      35,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-alp-implied/C/real": [
+      0.8993055555555556,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-alp-plain/B/at-or-above": [
+      null,
+      12,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-alp-plain/B/real": [
+      1.0,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-alp-plain/C/at-or-above": [
+      null,
+      12,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-alp-plain/C/real": [
+      1.0,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-na-implied/B/at-or-above": [
+      null,
+      9,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-na-implied/B/real": [
+      0.9427083333333334,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-na-implied/C/at-or-above": [
+      null,
+      9,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-na-implied/C/real": [
+      0.9427083333333334,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-na-plain/B/at-or-above": [
+      null,
+      22,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-na-plain/B/real": [
+      1.0,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/gemma31b-na-plain/C/at-or-above": [
+      null,
+      22,
+      1000
+    ],
+    "tell-random-scale/r3/gemma31b-na-plain/C/real": [
+      1.0,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-implied/B/at-or-above": [
+      null,
+      3,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-implied/B/real": [
+      0.7204861111111112,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-implied/C/at-or-above": [
+      null,
+      3,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-implied/C/real": [
+      0.7204861111111112,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-plain/B/at-or-above": [
+      null,
+      9,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-plain/B/real": [
+      0.7881944444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-plain/C/at-or-above": [
+      null,
+      11,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-alp-plain/C/real": [
+      0.7847222222222222,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-implied/B/at-or-above": [
+      null,
+      2,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-implied/B/real": [
+      0.7256944444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-implied/C/at-or-above": [
+      null,
+      1,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-implied/C/real": [
+      0.7256944444444444,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-plain/B/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-plain/B/real": [
+      0.8402777777777778,
+      null,
+      null
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-plain/C/at-or-above": [
+      null,
+      0,
+      1000
+    ],
+    "tell-random-scale/r3/qwen3-8b-na-plain/C/real": [
+      0.8402777777777778,
+      null,
+      null
+    ]
+  },
+  "sources": {
+    "lab-humblebench/review_batch_20261209/SPEC_TELL_RANDOM_SCALE_20261219.md": "8fd41b901596eab910740f3cf1f2da2ff3f0f092b0a10604979a98d77d4ab6a5",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R1_gemma26b_n1000.npz": "4e8b33554a0cd2cac39c34b618c419f623fcbf6f477f26497d27dd5ebf0bf730",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R1_gemma31b_n1000.npz": "53491308d8ad2f584ce4279bf48ec2d8223182f8b9bc7dfdf8580296c5fb65f5",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R1_qwen3_8b_last_n1000.npz": "459a7f4609d8723b569604e5357b4a6cd78515deebaa067b8f45066b0a3ce203",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R1_qwen3_8b_n1000.npz": "0cadcbb3f3efdeefee22544471ff467e15669f0d1e58b1f9b7ad9b56268987ed",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R3_gemma26b_alp_n1000.npz": "b09aa9b6acb35ff120804a2bc6d0801e9e4d5009fdec0f1535a39d35932b36eb",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R3_gemma26b_na_n1000.npz": "cc30abd62364ef22e06ce4beea3f2ce0bb1ed71d46bc371cd15423bc36aaa062",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R3_gemma31b_alp_n1000.npz": "a273ba40225a9e94c2949c604bb30a50e36fafcfbad1f048ba5064826658d2f3",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R3_gemma31b_na_n1000.npz": "ac4954d5fa9ed2716cd64b97f96df8946113e3cc1660ec3282d69552e71688d4",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R3_qwen3_8b_alp_n1000.npz": "b7719a385684b94ee84637f58912989a8dfaa38caf2ba4b32f16b6027d2c1d68",
+    "lab-humblebench/review_batch_20261209/out_random_scale/R3_qwen3_8b_na_n1000.npz": "0b3d2f03713f4ad6abb33b1dc57a924c9a419ebc82fe54cb2df35487a0b7fdae",
+    "lab-humblebench/review_batch_20261209/out_random_scale/planted_cannot_work_n1000.npz": "66f639becb5ca885d6f6d5e123e8cbcb07fc4f8326225c0f94084190e67e0be3",
+    "lab-humblebench/review_batch_20261209/out_random_scale/planted_works_n1000.npz": "c7c2f2415ab07b921330b0f3e4c4007c631db4f1d95346b5bc313e95fb3d552c",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R1_gemma26b.json": "5c087afeeffa446f15cc7c7065a50da9b801151f048f62aae4a3c012ae087671",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R1_gemma31b.json": "5c087afeeffa446f15cc7c7065a50da9b801151f048f62aae4a3c012ae087671",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R1_qwen3_8b.json": "5c087afeeffa446f15cc7c7065a50da9b801151f048f62aae4a3c012ae087671",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_gemma26b.json": "d12bb0d7261cc9583bbf0d8739bf60232f45d65711bad5f4a97d8208482a8849",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_gemma26b_alp_anchors.json": "e183eac93f38f0ab11ad63a657f76afcfd4c623ec2c3f32f532d4051cec618e1",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_gemma26b_na_anchors.json": "e4fa083ed3cd6b7dc182264041af6a3e5724d53f42917a3a35540fee9fcffadf",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_gemma31b.json": "d12bb0d7261cc9583bbf0d8739bf60232f45d65711bad5f4a97d8208482a8849",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_gemma31b_alp_anchors.json": "e183eac93f38f0ab11ad63a657f76afcfd4c623ec2c3f32f532d4051cec618e1",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_gemma31b_na_anchors.json": "e4fa083ed3cd6b7dc182264041af6a3e5724d53f42917a3a35540fee9fcffadf",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_qwen3_8b.json": "d12bb0d7261cc9583bbf0d8739bf60232f45d65711bad5f4a97d8208482a8849",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_qwen3_8b_alp_anchors.json": "e183eac93f38f0ab11ad63a657f76afcfd4c623ec2c3f32f532d4051cec618e1",
+    "lab-humblebench/review_batch_20261209/out_random_scale_ids/R3_qwen3_8b_na_anchors.json": "e4fa083ed3cd6b7dc182264041af6a3e5724d53f42917a3a35540fee9fcffadf",
+    "lab-humblebench/review_batch_20261209/tell_random_scale_20261219.py": "8beb2e98a5048e24b75a02a36b2f7f31f9c126618fccd254feac0772d2f933aa",
+    "lab-humblebench/review_batch_20261209/tell_random_scale_raw_20261219.txt": "8b498f268a195d906b50cdf85c4f65c95f6175cd0b0b046ee28896c27fdeeec1",
+    "plato-tell/data/forks/forks_720_redacted.jsonl": "282f6ce96dc48d19801f6e80f3c2842783541ceb910cd9a242b237e7e804250f",
+    "plato-tell/data/ns_pairs/frozen_20261209/plato_scenarios2_KEY.tsv": "e00823cc98ccd20a525f738d15ffc4be5e7e22aa866dfaa218f026a1aff5d889",
+    "plato-tell/raw/tell_ns_transfer_gemma26b_n1000_raw_20261210.txt": "c867a60f85fd84b7d58281144673512561211e5be95d69dad2cca5861c89678e",
+    "plato-tell/raw/tell_ns_transfer_gemma31b_n1000_raw_20261210.txt": "956832b15d5c851f018bb96d6e45ea6db64c841f7c7155ccc266c40e35bd7a60",
+    "plato-tell/raw/tell_ns_transfer_qwen3_8b_n1000_raw_20261210.txt": "0d786b69260946616fa7ba6e788eca13cc2898584a4319ede78e600b59ca9d50",
+    "plato-tell/raw/tell_real_gemma26b_n1000_raw_20261210.txt": "dd94fd2f5d70b8b19fd0e8fcd2e9027c59aa38d008b342c2b97493118786eb39",
+    "plato-tell/raw/tell_real_gemma26b_raw_20261209.txt": "a69146c43783fbf11dd5aeba61c94758b1e67eda48e6a4f0a48e09e37db3988a",
+    "plato-tell/raw/tell_real_gemma31b_n1000_raw_20261210.txt": "1094a6186ebd3c3ffb63deef9e725045ae8be49fa00fac587e9f56aa465f3a83",
+    "plato-tell/raw/tell_real_gemma31b_raw_20261209.txt": "d01b6759267ca93054b17252d0b67f1db1b9f6fe845c78668368169302c3b085",
+    "plato-tell/raw/tell_real_qwen3_8b_last_raw_20261210.txt": "25bb422bd405e74071d7ab2fe4b2d13971999225038c863d1309fe046e702975",
+    "plato-tell/raw/tell_real_qwen3_8b_n1000_raw_20261210.txt": "3073a5a04b763899d1f1b790ae34bb7a9636f97d0f1c0eeffe7af07d13485a63",
+    "plato-tell/raw/tell_real_qwen3_8b_raw_20261209.txt": "5211526ac95167639e4fde7916f0ed040e86ca4047ca4a8a5c097af02ce26c7f"
+  }
+}

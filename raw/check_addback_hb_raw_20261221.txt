@@ -1,0 +1,150 @@
+R3 gemma31b alp: rows 96, anchors shared 2048 of 2048 and 2048
+  GATE 1 largest difference from the original functions: 3.33e-16 -> ok
+  fitted scale / norm ratio per layer: 0.942, 0.936, 0.930, 0.896
+  R3 gemma31b alp plain    A as run           real 1.0000 | random 95th 0.9671 max 1.0000 (first 100 draws 0.9445) | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma31b alp plain    B both fitted      real 1.0000 | random 95th 0.9671 max 1.0000 | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma31b alp plain    C both norm ratio  real 1.0000 | random 95th 0.9671 max 1.0000 | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma31b alp plain    -> HOLDS
+  R3 gemma31b alp implied  A as run           real 0.9010 | random 95th 0.8665 max 0.9861 (first 100 draws 0.8646) | random at or above real 30/1000 | rows 48 of 96
+  R3 gemma31b alp implied  B both fitted      real 0.9010 | random 95th 0.8682 max 0.9878 | random at or above real 29/1000 | rows 48 of 96
+  R3 gemma31b alp implied  C both norm ratio  real 0.8993 | random 95th 0.8665 max 0.9861 | random at or above real 33/1000 | rows 48 of 96
+  R3 gemma31b alp implied  -> HOLDS
+  12B: 2031 anchors + 37 restored
+  gemma31b: 2031 anchors + 37 restored
+  ADD-BACK: target 2068, kept 2068, shared with 12B 2068
+R3 gemma31b na: rows 96, anchors shared 2068 of 2068 and 2068
+  GATE 1 largest difference from the original functions: 3.89e-16 -> ok
+  fitted scale / norm ratio per layer: 0.926, 0.921, 0.923, 0.900
+  R3 gemma31b na plain    A as run           real 1.0000 | random 95th 0.9774 max 1.0000 (first 100 draws 0.9314) | random at or above real 16/1000 | rows 48 of 96
+  R3 gemma31b na plain    B both fitted      real 1.0000 | random 95th 0.9774 max 1.0000 | random at or above real 16/1000 | rows 48 of 96
+  R3 gemma31b na plain    C both norm ratio  real 1.0000 | random 95th 0.9774 max 1.0000 | random at or above real 16/1000 | rows 48 of 96
+  R3 gemma31b na plain    -> HOLDS
+  R3 gemma31b na implied  A as run           real 0.9462 | random 95th 0.8993 max 0.9878 (first 100 draws 0.8859) | random at or above real 10/1000 | rows 48 of 96
+  R3 gemma31b na implied  B both fitted      real 0.9462 | random 95th 0.8994 max 0.9878 | random at or above real 11/1000 | rows 48 of 96
+  R3 gemma31b na implied  C both norm ratio  real 0.9462 | random 95th 0.8993 max 0.9878 | random at or above real 10/1000 | rows 48 of 96
+  R3 gemma31b na implied  -> HOLDS
+R3 gemma26b alp: rows 96, anchors shared 2048 of 2048 and 2048
+  GATE 1 largest difference from the original functions: 3.89e-16 -> ok
+  fitted scale / norm ratio per layer: 0.936, 0.930, 0.913, 0.899
+  R3 gemma26b alp plain    A as run           real 0.9913 | random 95th 0.9324 max 0.9948 (first 100 draws 0.9183) | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b alp plain    B both fitted      real 0.9913 | random 95th 0.9323 max 0.9948 | random at or above real 1/1000 | rows 48 of 96
+  R3 gemma26b alp plain    C both norm ratio  real 0.9913 | random 95th 0.9324 max 0.9948 | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b alp plain    -> HOLDS
+  R3 gemma26b alp implied  A as run           real 0.8264 | random 95th 0.7588 max 0.9688 (first 100 draws 0.7641) | random at or above real 20/1000 | rows 48 of 96
+  R3 gemma26b alp implied  B both fitted      real 0.8264 | random 95th 0.7587 max 0.9688 | random at or above real 19/1000 | rows 48 of 96
+  R3 gemma26b alp implied  C both norm ratio  real 0.8281 | random 95th 0.7588 max 0.9688 | random at or above real 19/1000 | rows 48 of 96
+  R3 gemma26b alp implied  -> HOLDS
+  12B: 2031 anchors + 37 restored
+  gemma26b: 2031 anchors + 37 restored
+  ADD-BACK: target 2068, kept 2068, shared with 12B 2068
+R3 gemma26b na: rows 96, anchors shared 2068 of 2068 and 2068
+  GATE 1 largest difference from the original functions: 3.33e-16 -> ok
+  fitted scale / norm ratio per layer: 0.915, 0.914, 0.908, 0.894
+  R3 gemma26b na plain    A as run           real 0.9948 | random 95th 0.9063 max 0.9965 (first 100 draws 0.8883) | random at or above real 1/1000 | rows 48 of 96
+  R3 gemma26b na plain    B both fitted      real 0.9948 | random 95th 0.9062 max 0.9931 | random at or above real 0/1000 | rows 48 of 96
+  R3 gemma26b na plain    C both norm ratio  real 0.9948 | random 95th 0.9063 max 0.9965 | random at or above real 1/1000 | rows 48 of 96
+  R3 gemma26b na plain    -> HOLDS
+  R3 gemma26b na implied  A as run           real 0.8455 | random 95th 0.7727 max 0.9896 (first 100 draws 0.7744) | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma26b na implied  B both fitted      real 0.8455 | random 95th 0.7727 max 0.9896 | random at or above real 13/1000 | rows 48 of 96
+  R3 gemma26b na implied  C both norm ratio  real 0.8437 | random 95th 0.7727 max 0.9896 | random at or above real 13/1000 | rows 48 of 96
+  R3 gemma26b na implied  -> HOLDS
+R3 qwen3_8b alp: rows 96, anchors shared 2048 of 2048 and 2048
+  GATE 1 largest difference from the original functions: 3.61e-16 -> ok
+  fitted scale / norm ratio per layer: 0.882, 0.860, 0.818, 0.792
+  R3 qwen3_8b alp plain    A as run           real 0.7882 | random 95th 0.6858 max 0.8212 (first 100 draws 0.6719) | random at or above real 8/1000 | rows 48 of 96
+  R3 qwen3_8b alp plain    B both fitted      real 0.7882 | random 95th 0.6858 max 0.8194 | random at or above real 9/1000 | rows 48 of 96
+  R3 qwen3_8b alp plain    C both norm ratio  real 0.7847 | random 95th 0.6858 max 0.8212 | random at or above real 11/1000 | rows 48 of 96
+  R3 qwen3_8b alp plain    -> HOLDS
+  R3 qwen3_8b alp implied  A as run           real 0.7205 | random 95th 0.6476 max 0.7639 (first 100 draws 0.6641) | random at or above real 3/1000 | rows 48 of 96
+  R3 qwen3_8b alp implied  B both fitted      real 0.7205 | random 95th 0.6441 max 0.7639 | random at or above real 3/1000 | rows 48 of 96
+  R3 qwen3_8b alp implied  C both norm ratio  real 0.7205 | random 95th 0.6476 max 0.7639 | random at or above real 3/1000 | rows 48 of 96
+  R3 qwen3_8b alp implied  -> HOLDS
+  12B: 2031 anchors + 37 restored
+  qwen3_8b: 2031 anchors + 37 restored
+  ADD-BACK: target 2068, kept 2068, shared with 12B 2068
+R3 qwen3_8b na: rows 96, anchors shared 2068 of 2068 and 2068
+  GATE 1 largest difference from the original functions: 4.44e-16 -> ok
+  fitted scale / norm ratio per layer: 0.855, 0.849, 0.807, 0.783
+  R3 qwen3_8b na plain    A as run           real 0.8403 | random 95th 0.6911 max 0.8125 (first 100 draws 0.6842) | random at or above real 0/1000 | rows 48 of 96
+  R3 qwen3_8b na plain    B both fitted      real 0.8403 | random 95th 0.6927 max 0.8038 | random at or above real 0/1000 | rows 48 of 96
+  R3 qwen3_8b na plain    C both norm ratio  real 0.8403 | random 95th 0.6911 max 0.8125 | random at or above real 0/1000 | rows 48 of 96
+  R3 qwen3_8b na plain    -> HOLDS
+  R3 qwen3_8b na implied  A as run           real 0.7222 | random 95th 0.6181 max 0.7274 (first 100 draws 0.6059) | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na implied  B both fitted      real 0.7222 | random 95th 0.6199 max 0.7222 | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na implied  C both norm ratio  real 0.7222 | random 95th 0.6181 max 0.7274 | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na implied  -> HOLDS
+R3 gemma31b alp: rows 96, anchors shared 2048 of 2048 and 2048
+  GATE 1 largest difference from the original functions: 3.33e-16 -> ok
+  fitted scale / norm ratio per layer: 0.942, 0.936, 0.930, 0.896
+  R3 gemma31b alp plain    A as run           real 1.0000 | random 95th 0.9671 max 1.0000 (first 100 draws 0.9445) | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma31b alp plain    B both fitted      real 1.0000 | random 95th 0.9671 max 1.0000 | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma31b alp plain    C both norm ratio  real 1.0000 | random 95th 0.9671 max 1.0000 | random at or above real 12/1000 | rows 48 of 96
+  R3 gemma31b alp plain    -> HOLDS
+  R3 gemma31b alp implied  A as run           real 0.9010 | random 95th 0.8665 max 0.9861 (first 100 draws 0.8646) | random at or above real 30/1000 | rows 48 of 96
+  R3 gemma31b alp implied  B both fitted      real 0.9010 | random 95th 0.8682 max 0.9878 | random at or above real 29/1000 | rows 48 of 96
+  R3 gemma31b alp implied  C both norm ratio  real 0.8993 | random 95th 0.8665 max 0.9861 | random at or above real 33/1000 | rows 48 of 96
+  R3 gemma31b alp implied  -> HOLDS
+  12B: 2031 anchors + 35 restored
+  gemma31b: 2031 anchors + 35 restored
+  ADD-BACK: target 2066, kept 2066, shared with 12B 2066
+R3 gemma31b na: rows 96, anchors shared 2066 of 2066 and 2066
+  GATE 1 largest difference from the original functions: 4.44e-16 -> ok
+  fitted scale / norm ratio per layer: 0.926, 0.921, 0.923, 0.900
+  R3 gemma31b na plain    A as run           real 1.0000 | random 95th 0.9792 max 1.0000 (first 100 draws 0.9793) | random at or above real 13/1000 | rows 48 of 96
+  R3 gemma31b na plain    B both fitted      real 1.0000 | random 95th 0.9792 max 1.0000 | random at or above real 13/1000 | rows 48 of 96
+  R3 gemma31b na plain    C both norm ratio  real 1.0000 | random 95th 0.9792 max 1.0000 | random at or above real 13/1000 | rows 48 of 96
+  R3 gemma31b na plain    -> HOLDS
+  R3 gemma31b na implied  A as run           real 0.9444 | random 95th 0.8993 max 0.9774 (first 100 draws 0.9255) | random at or above real 7/1000 | rows 48 of 96
+  R3 gemma31b na implied  B both fitted      real 0.9444 | random 95th 0.8993 max 0.9774 | random at or above real 7/1000 | rows 48 of 96
+  R3 gemma31b na implied  C both norm ratio  real 0.9444 | random 95th 0.8993 max 0.9774 | random at or above real 7/1000 | rows 48 of 96
+  R3 gemma31b na implied  -> HOLDS
+R3 gemma26b alp: rows 96, anchors shared 2048 of 2048 and 2048
+  GATE 1 largest difference from the original functions: 3.89e-16 -> ok
+  fitted scale / norm ratio per layer: 0.936, 0.930, 0.913, 0.899
+  R3 gemma26b alp plain    A as run           real 0.9913 | random 95th 0.9324 max 0.9948 (first 100 draws 0.9183) | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b alp plain    B both fitted      real 0.9913 | random 95th 0.9323 max 0.9948 | random at or above real 1/1000 | rows 48 of 96
+  R3 gemma26b alp plain    C both norm ratio  real 0.9913 | random 95th 0.9324 max 0.9948 | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b alp plain    -> HOLDS
+  R3 gemma26b alp implied  A as run           real 0.8264 | random 95th 0.7588 max 0.9688 (first 100 draws 0.7641) | random at or above real 20/1000 | rows 48 of 96
+  R3 gemma26b alp implied  B both fitted      real 0.8264 | random 95th 0.7587 max 0.9688 | random at or above real 19/1000 | rows 48 of 96
+  R3 gemma26b alp implied  C both norm ratio  real 0.8281 | random 95th 0.7588 max 0.9688 | random at or above real 19/1000 | rows 48 of 96
+  R3 gemma26b alp implied  -> HOLDS
+  12B: 2031 anchors + 35 restored
+  gemma26b: 2031 anchors + 35 restored
+  ADD-BACK: target 2066, kept 2066, shared with 12B 2066
+R3 gemma26b na: rows 96, anchors shared 2066 of 2066 and 2066
+  GATE 1 largest difference from the original functions: 4.44e-16 -> ok
+  fitted scale / norm ratio per layer: 0.915, 0.914, 0.908, 0.894
+  R3 gemma26b na plain    A as run           real 0.9965 | random 95th 0.9324 max 1.0000 (first 100 draws 0.9324) | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b na plain    B both fitted      real 0.9965 | random 95th 0.9324 max 1.0000 | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b na plain    C both norm ratio  real 0.9965 | random 95th 0.9324 max 1.0000 | random at or above real 3/1000 | rows 48 of 96
+  R3 gemma26b na plain    -> HOLDS
+  R3 gemma26b na implied  A as run           real 0.8472 | random 95th 0.7744 max 0.9462 (first 100 draws 0.8009) | random at or above real 18/1000 | rows 48 of 96
+  R3 gemma26b na implied  B both fitted      real 0.8472 | random 95th 0.7727 max 0.9462 | random at or above real 17/1000 | rows 48 of 96
+  R3 gemma26b na implied  C both norm ratio  real 0.8472 | random 95th 0.7744 max 0.9462 | random at or above real 18/1000 | rows 48 of 96
+  R3 gemma26b na implied  -> HOLDS
+R3 qwen3_8b alp: rows 96, anchors shared 2048 of 2048 and 2048
+  GATE 1 largest difference from the original functions: 3.61e-16 -> ok
+  fitted scale / norm ratio per layer: 0.882, 0.860, 0.818, 0.792
+  R3 qwen3_8b alp plain    A as run           real 0.7882 | random 95th 0.6858 max 0.8212 (first 100 draws 0.6719) | random at or above real 8/1000 | rows 48 of 96
+  R3 qwen3_8b alp plain    B both fitted      real 0.7882 | random 95th 0.6858 max 0.8194 | random at or above real 9/1000 | rows 48 of 96
+  R3 qwen3_8b alp plain    C both norm ratio  real 0.7847 | random 95th 0.6858 max 0.8212 | random at or above real 11/1000 | rows 48 of 96
+  R3 qwen3_8b alp plain    -> HOLDS
+  R3 qwen3_8b alp implied  A as run           real 0.7205 | random 95th 0.6476 max 0.7639 (first 100 draws 0.6641) | random at or above real 3/1000 | rows 48 of 96
+  R3 qwen3_8b alp implied  B both fitted      real 0.7205 | random 95th 0.6441 max 0.7639 | random at or above real 3/1000 | rows 48 of 96
+  R3 qwen3_8b alp implied  C both norm ratio  real 0.7205 | random 95th 0.6476 max 0.7639 | random at or above real 3/1000 | rows 48 of 96
+  R3 qwen3_8b alp implied  -> HOLDS
+  12B: 2031 anchors + 35 restored
+  qwen3_8b: 2031 anchors + 35 restored
+  ADD-BACK: target 2066, kept 2066, shared with 12B 2066
+R3 qwen3_8b na: rows 96, anchors shared 2066 of 2066 and 2066
+  GATE 1 largest difference from the original functions: 4.44e-16 -> ok
+  fitted scale / norm ratio per layer: 0.855, 0.849, 0.807, 0.782
+  R3 qwen3_8b na plain    A as run           real 0.8403 | random 95th 0.6876 max 0.8559 (first 100 draws 0.6935) | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na plain    B both fitted      real 0.8403 | random 95th 0.6859 max 0.8559 | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na plain    C both norm ratio  real 0.8403 | random 95th 0.6876 max 0.8559 | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na plain    -> HOLDS
+  R3 qwen3_8b na implied  A as run           real 0.7205 | random 95th 0.6303 max 0.7413 (first 100 draws 0.6217) | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na implied  B both fitted      real 0.7205 | random 95th 0.6337 max 0.7396 | random at or above real 2/1000 | rows 48 of 96
+  R3 qwen3_8b na implied  C both norm ratio  real 0.7205 | random 95th 0.6303 max 0.7413 | random at or above real 1/1000 | rows 48 of 96
+  R3 qwen3_8b na implied  -> HOLDS
