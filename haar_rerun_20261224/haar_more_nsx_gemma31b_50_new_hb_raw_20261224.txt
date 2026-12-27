@@ -1,0 +1,14 @@
+script 288665948ec4abda | helper 321915ebc9e71dd1 | mode nsx gemma31b 50 new | 2026-12-24 11:00:04 | OMP=4
+NEW arm: np.linalg.qr patched to the sign-fixed QR; patch live: ok
+TARGET gemma31b: NS rows 96, bar-swap rows 48, layers [36, 40, 44, 52] (layer_)
+
+ANCHORS alp: 2048 shared rows
+  rot : plain AUROC 1.000 pairs 24/24; implied AUROC 0.901 pairs 24/24; bar-swap moved right 44/48
+  lsq : plain AUROC 0.998 pairs 24/24; implied AUROC 0.911 pairs 24/24; bar-swap moved right 45/48
+  random-rotation nulls (50), 95th / max: plain AUROC 0.976 / 0.995, pairs 24 / 24; implied AUROC 0.903 / 0.943, pairs 24 / 24; bar-swap moved 45 / 48
+
+ANCHORS na: 2031 shared rows
+  rot : plain AUROC 1.000 pairs 24/24; implied AUROC 0.943 pairs 24/24; bar-swap moved right 47/48
+  lsq : plain AUROC 1.000 pairs 24/24; implied AUROC 0.939 pairs 24/24; bar-swap moved right 47/48
+  random-rotation nulls (50), 95th / max: plain AUROC 0.965 / 1.000, pairs 24 / 24; implied AUROC 0.884 / 0.938, pairs 24 / 24; bar-swap moved 45 / 48
+run time 428.0 s

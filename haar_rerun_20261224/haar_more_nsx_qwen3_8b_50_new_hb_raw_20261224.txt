@@ -1,0 +1,14 @@
+script 288665948ec4abda | helper 321915ebc9e71dd1 | mode nsx qwen3_8b 50 new | 2026-12-24 11:12:38 | OMP=4
+NEW arm: np.linalg.qr patched to the sign-fixed QR; patch live: ok
+TARGET qwen3_8b: NS rows 96, bar-swap rows 48, layers [22, 24, 28, 30] (last_)
+
+ANCHORS alp: 2048 shared rows
+  rot : plain AUROC 0.788 pairs 22/24; implied AUROC 0.720 pairs 24/24; bar-swap moved right 44/48
+  lsq : plain AUROC 0.762 pairs 22/24; implied AUROC 0.720 pairs 24/24; bar-swap moved right 44/48
+  random-rotation nulls (50), 95th / max: plain AUROC 0.675 / 0.722, pairs 22 / 24; implied AUROC 0.619 / 0.653, pairs 23 / 24; bar-swap moved 40 / 43
+
+ANCHORS na: 2031 shared rows
+  rot : plain AUROC 0.840 pairs 24/24; implied AUROC 0.726 pairs 24/24; bar-swap moved right 44/48
+  lsq : plain AUROC 0.800 pairs 24/24; implied AUROC 0.705 pairs 23/24; bar-swap moved right 43/48
+  random-rotation nulls (50), 95th / max: plain AUROC 0.665 / 0.729, pairs 22 / 23; implied AUROC 0.612 / 0.694, pairs 23 / 24; bar-swap moved 42 / 44
+run time 383.3 s

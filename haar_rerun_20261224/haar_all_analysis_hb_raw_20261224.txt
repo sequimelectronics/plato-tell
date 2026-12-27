@@ -1,0 +1,133 @@
+script 5147c68aae473d64 | mode analyse | 2026-12-24 07:11:41 | OMP=4 | numpy 2.4.2
+== MATCH gates (OLD arm vs the 12-19 run)
+  r1 gemma31b: 4 AUROC lines, identical to the 12-19 raw log: ok
+  r1 gemma26b: 4 AUROC lines, identical to the 12-19 raw log: ok
+  r1 qwen3_8b: 4 AUROC lines, identical to the 12-19 raw log: ok
+  r1 qwen3_8b_last: 4 AUROC lines, identical to the 12-19 raw log: ok
+  r3 gemma31b: 16 AUROC lines, identical to the 12-19 raw log: ok
+  r3 gemma26b: 16 AUROC lines, identical to the 12-19 raw log: ok
+  r3 qwen3_8b: 16 AUROC lines, identical to the 12-19 raw log: ok
+  R1_gemma26b_n1000.npz: arrays identical to the 12-19 npz: ok
+  R1_gemma31b_n1000.npz: arrays identical to the 12-19 npz: ok
+  R1_qwen3_8b_last_n1000.npz: arrays identical to the 12-19 npz: ok
+  R1_qwen3_8b_n1000.npz: arrays identical to the 12-19 npz: ok
+  R3_gemma26b_alp_n1000.npz: arrays identical to the 12-19 npz: ok
+  R3_gemma26b_na_n1000.npz: arrays identical to the 12-19 npz: ok
+  R3_gemma31b_alp_n1000.npz: arrays identical to the 12-19 npz: ok
+  R3_gemma31b_na_n1000.npz: arrays identical to the 12-19 npz: ok
+  R3_qwen3_8b_alp_n1000.npz: arrays identical to the 12-19 npz: ok
+  R3_qwen3_8b_na_n1000.npz: arrays identical to the 12-19 npz: ok
+
+== Per cell: recipe A = real fit vs random ratio (paper tables); B = both fitted; C = both norm ratio
+   cols: real | 95th old -> new | margin real-95th old -> new | max old -> new | at/above old -> new (float as 12-19; half-pair) | clears 95th old/new
+  R1_gemma26b          k6       A real 0.9945 | 95th 0.7373 -> 0.7373 | margin +0.2573 -> +0.2572 | max 0.9419 -> 0.8433 | at/above 0->0 (hp 0->0) | clears True/True | first-100 95th 0.7422 -> 0.7400
+  R1_gemma26b          k6       B real 0.9945 | 95th 0.7251 -> 0.7263 | margin +0.2694 -> +0.2683 | max 0.9244 -> 0.8243 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_gemma26b          k6       C real 0.9949 | 95th 0.7373 -> 0.7373 | margin +0.2577 -> +0.2576 | max 0.9419 -> 0.8433 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_gemma31b          k6       A real 0.9899 | 95th 0.7202 -> 0.7185 | margin +0.2697 -> +0.2714 | max 0.8220 -> 0.8543 | at/above 0->0 (hp 0->0) | clears True/True | first-100 95th 0.7173 -> 0.7349
+  R1_gemma31b          k6       B real 0.9899 | 95th 0.7110 -> 0.7085 | margin +0.2789 -> +0.2814 | max 0.8117 -> 0.8330 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_gemma31b          k6       C real 0.9909 | 95th 0.7202 -> 0.7185 | margin +0.2707 -> +0.2724 | max 0.8220 -> 0.8543 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_qwen3_8b_last     k6       A real 0.8616 | 95th 0.6570 -> 0.6596 | margin +0.2046 -> +0.2020 | max 0.7910 -> 0.7869 | at/above 0->0 (hp 0->0) | clears True/True | first-100 95th 0.6504 -> 0.6711
+  R1_qwen3_8b_last     k6       B real 0.8616 | 95th 0.6442 -> 0.6424 | margin +0.2174 -> +0.2192 | max 0.7548 -> 0.7521 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_qwen3_8b_last     k6       C real 0.8619 | 95th 0.6570 -> 0.6596 | margin +0.2050 -> +0.2024 | max 0.7910 -> 0.7869 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_qwen3_8b          k6       A real 0.7446 | 95th 0.6227 -> 0.6207 | margin +0.1218 -> +0.1239 | max 0.7694 -> 0.7596 | at/above 2->2 (hp 2->2) | clears True/True | first-100 95th 0.6444 -> 0.6237
+  R1_qwen3_8b          k6       B real 0.7446 | 95th 0.6031 -> 0.6027 | margin +0.1415 -> +0.1419 | max 0.7124 -> 0.7112 | at/above 0->0 (hp 0->0) | clears True/True
+  R1_qwen3_8b          k6       C real 0.7519 | 95th 0.6227 -> 0.6207 | margin +0.1292 -> +0.1312 | max 0.7694 -> 0.7596 | at/above 2->1 (hp 2->1) | clears True/True
+  R3_gemma26b_alp      plain    A real 0.9913 | 95th 0.9324 -> 0.9185 | margin +0.0589 -> +0.0728 | max 0.9948 -> 0.9983 | at/above 3->1 (hp 3->1) | clears True/True
+  R3_gemma26b_alp      plain    B real 0.9913 | 95th 0.9323 -> 0.9185 | margin +0.0590 -> +0.0728 | max 0.9948 -> 0.9983 | at/above 1->1 (hp 1->1) | clears True/True
+  R3_gemma26b_alp      plain    C real 0.9913 | 95th 0.9324 -> 0.9185 | margin +0.0589 -> +0.0728 | max 0.9948 -> 0.9983 | at/above 3->1 (hp 3->1) | clears True/True
+  R3_gemma26b_alp      implied  A real 0.8264 | 95th 0.7588 -> 0.7483 | margin +0.0676 -> +0.0781 | max 0.9688 -> 0.8733 | at/above 20->9 (hp 20->9) | clears True/True
+  R3_gemma26b_alp      implied  B real 0.8264 | 95th 0.7587 -> 0.7449 | margin +0.0677 -> +0.0815 | max 0.9688 -> 0.8733 | at/above 19->9 (hp 19->9) | clears True/True
+  R3_gemma26b_alp      implied  C real 0.8281 | 95th 0.7588 -> 0.7483 | margin +0.0694 -> +0.0799 | max 0.9688 -> 0.8733 | at/above 19->9 (hp 19->9) | clears True/True
+  R3_gemma26b_na       plain    A real 0.9931 | 95th 0.9288 -> 0.9168 | margin +0.0642 -> +0.0763 | max 0.9896 -> 0.9965 | at/above 0->1 (hp 0->1) | clears True/True
+  R3_gemma26b_na       plain    B real 0.9931 | 95th 0.9288 -> 0.9168 | margin +0.0642 -> +0.0762 | max 0.9896 -> 0.9965 | at/above 0->1 (hp 0->1) | clears True/True
+  R3_gemma26b_na       plain    C real 0.9931 | 95th 0.9288 -> 0.9168 | margin +0.0642 -> +0.0763 | max 0.9896 -> 0.9965 | at/above 0->1 (hp 0->1) | clears True/True
+  R3_gemma26b_na       implied  A real 0.8490 | 95th 0.7780 -> 0.7536 | margin +0.0710 -> +0.0954 | max 0.9132 -> 0.9618 | at/above 13->6 (hp 13->6) | clears True/True
+  R3_gemma26b_na       implied  B real 0.8490 | 95th 0.7760 -> 0.7535 | margin +0.0729 -> +0.0955 | max 0.9115 -> 0.9618 | at/above 12->6 (hp 12->6) | clears True/True
+  R3_gemma26b_na       implied  C real 0.8490 | 95th 0.7780 -> 0.7536 | margin +0.0710 -> +0.0954 | max 0.9132 -> 0.9618 | at/above 13->6 (hp 13->6) | clears True/True
+  R3_gemma31b_alp      plain    A real 1.0000 | 95th 0.9671 -> 0.9568 | margin +0.0329 -> +0.0432 | max 1.0000 -> 1.0000 | at/above 12->8 (hp 12->8) | clears True/True
+  R3_gemma31b_alp      plain    B real 1.0000 | 95th 0.9671 -> 0.9567 | margin +0.0329 -> +0.0433 | max 1.0000 -> 1.0000 | at/above 12->8 (hp 12->8) | clears True/True
+  R3_gemma31b_alp      plain    C real 1.0000 | 95th 0.9671 -> 0.9568 | margin +0.0329 -> +0.0432 | max 1.0000 -> 1.0000 | at/above 12->8 (hp 12->8) | clears True/True
+  R3_gemma31b_alp      implied  A real 0.9010 | 95th 0.8665 -> 0.8629 | margin +0.0345 -> +0.0381 | max 0.9861 -> 0.9757 | at/above 30->28 (hp 31->28) | clears True/True
+  R3_gemma31b_alp      implied  B real 0.9010 | 95th 0.8682 -> 0.8612 | margin +0.0328 -> +0.0398 | max 0.9878 -> 0.9757 | at/above 29->28 (hp 30->28) | clears True/True
+  R3_gemma31b_alp      implied  C real 0.8993 | 95th 0.8665 -> 0.8629 | margin +0.0328 -> +0.0364 | max 0.9861 -> 0.9757 | at/above 33->28 (hp 35->28) | clears True/True
+  R3_gemma31b_na       plain    A real 1.0000 | 95th 0.9809 -> 0.9809 | margin +0.0191 -> +0.0191 | max 1.0000 -> 1.0000 | at/above 22->17 (hp 22->17) | clears True/True
+  R3_gemma31b_na       plain    B real 1.0000 | 95th 0.9809 -> 0.9810 | margin +0.0191 -> +0.0190 | max 1.0000 -> 1.0000 | at/above 22->17 (hp 22->17) | clears True/True
+  R3_gemma31b_na       plain    C real 1.0000 | 95th 0.9809 -> 0.9809 | margin +0.0191 -> +0.0191 | max 1.0000 -> 1.0000 | at/above 22->17 (hp 22->17) | clears True/True
+  R3_gemma31b_na       implied  A real 0.9427 | 95th 0.8906 -> 0.8891 | margin +0.0521 -> +0.0536 | max 0.9635 -> 0.9861 | at/above 9->14 (hp 9->14) | clears True/True
+  R3_gemma31b_na       implied  B real 0.9427 | 95th 0.8906 -> 0.8907 | margin +0.0521 -> +0.0520 | max 0.9618 -> 0.9861 | at/above 9->14 (hp 9->14) | clears True/True
+  R3_gemma31b_na       implied  C real 0.9427 | 95th 0.8906 -> 0.8891 | margin +0.0521 -> +0.0536 | max 0.9635 -> 0.9861 | at/above 9->14 (hp 9->14) | clears True/True
+  R3_qwen3_8b_alp      plain    A real 0.7882 | 95th 0.6858 -> 0.6892 | margin +0.1024 -> +0.0990 | max 0.8212 -> 0.8594 | at/above 8->6 (hp 8->6) | clears True/True
+  R3_qwen3_8b_alp      plain    B real 0.7882 | 95th 0.6858 -> 0.6894 | margin +0.1024 -> +0.0988 | max 0.8194 -> 0.8611 | at/above 9->6 (hp 9->6) | clears True/True
+  R3_qwen3_8b_alp      plain    C real 0.7847 | 95th 0.6858 -> 0.6892 | margin +0.0990 -> +0.0955 | max 0.8212 -> 0.8594 | at/above 11->6 (hp 11->6) | clears True/True
+  R3_qwen3_8b_alp      implied  A real 0.7205 | 95th 0.6476 -> 0.6337 | margin +0.0729 -> +0.0868 | max 0.7639 -> 0.7431 | at/above 3->4 (hp 3->4) | clears True/True
+  R3_qwen3_8b_alp      implied  B real 0.7205 | 95th 0.6441 -> 0.6320 | margin +0.0764 -> +0.0885 | max 0.7639 -> 0.7483 | at/above 3->4 (hp 3->4) | clears True/True
+  R3_qwen3_8b_alp      implied  C real 0.7205 | 95th 0.6476 -> 0.6337 | margin +0.0729 -> +0.0868 | max 0.7639 -> 0.7431 | at/above 3->4 (hp 3->4) | clears True/True
+  R3_qwen3_8b_na       plain    A real 0.8403 | 95th 0.7083 -> 0.7049 | margin +0.1319 -> +0.1353 | max 0.8316 -> 0.8437 | at/above 0->1 (hp 0->1) | clears True/True
+  R3_qwen3_8b_na       plain    B real 0.8403 | 95th 0.7101 -> 0.7067 | margin +0.1302 -> +0.1336 | max 0.8299 -> 0.8472 | at/above 0->1 (hp 0->1) | clears True/True
+  R3_qwen3_8b_na       plain    C real 0.8403 | 95th 0.7083 -> 0.7049 | margin +0.1319 -> +0.1353 | max 0.8316 -> 0.8437 | at/above 0->1 (hp 0->1) | clears True/True
+  R3_qwen3_8b_na       implied  A real 0.7257 | 95th 0.6337 -> 0.6441 | margin +0.0920 -> +0.0816 | max 0.7552 -> 0.7101 | at/above 1->0 (hp 1->0) | clears True/True
+  R3_qwen3_8b_na       implied  B real 0.7257 | 95th 0.6338 -> 0.6424 | margin +0.0919 -> +0.0832 | max 0.7517 -> 0.7101 | at/above 2->0 (hp 2->0) | clears True/True
+  R3_qwen3_8b_na       implied  C real 0.7257 | 95th 0.6337 -> 0.6441 | margin +0.0920 -> +0.0816 | max 0.7552 -> 0.7101 | at/above 1->0 (hp 1->0) | clears True/True
+
+(a) cells where the real score no longer clears the NEW 95th (any recipe): none
+
+== (b) printed values (Tell 3.44 preview) | printed | OLD at printed precision | NEW | status
+  R1 31B random 95th (100 draws)                                         l.292, l.720                 printed 0.717      old 0.717      new 0.735      CHANGES
+  R1 26B random 95th (100 draws)                                         l.293, l.722                 printed 0.742      old 0.742      new 0.740      CHANGES
+  R1 Qwen </think> random 95th (100 draws)                               l.294, l.303, l.309, l.724   printed 0.644      old 0.644      new 0.624      CHANGES
+  R1 Qwen seq[-1] random 95th (1,000 draws)                              l.295, l.305, l.726, l.780   printed 0.657      old 0.657      new 0.660      CHANGES
+  App B R1_gemma31b 'max of 20' (checked against max of first 20 draws)  l.720-724                    printed 0.750      old 0.744      new 0.740      NOT REPRODUCED
+  App B R1_gemma26b 'max of 20' (checked against max of first 20 draws)  l.720-724                    printed 0.698      old 0.807      new 0.774      NOT REPRODUCED
+  App B R1_qwen3_8b 'max of 20' (checked against max of first 20 draws)  l.720-724                    printed 0.725      old 0.710      new 0.637      NOT REPRODUCED
+  R1_qwen3_8b 1,000-draw rerun 95th                                      l.688                        printed 0.623      old 0.623      new 0.621      CHANGES
+  R1_gemma31b 1,000-draw rerun 95th                                      l.688                        printed 0.720      old 0.720      new 0.719      CHANGES
+  R1_gemma26b 1,000-draw rerun 95th                                      l.688                        printed 0.737      old 0.737      new 0.737      same
+  Limit 9 forks random 95ths range (100 draws)                           l.517                        printed 0.72-0.74  old 0.72-0.74  new 0.73-0.74  CHANGES
+  Limit 9 forks random 95ths range (1,000 draws)                         l.517                        printed 0.72-0.74  old 0.72-0.74  new 0.72-0.74  same
+  Abstract Qwen 'at most' control 95th (rot vs 0.604, 0.562)             l.26-27                      printed 0.644      old 0.644      new 0.624      CHANGES
+  Abstract Gemma 'at most' control 95th (rot vs 0.833/0.840/0.609/0.605) l.25                         printed 0.840      old 0.840      new 0.840      same
+  R1 Gemma margins over every control (printed AUROCs 0.990/0.995)       l.299                        printed 0.16-0.39  old 0.16-0.39  new 0.16-0.39  same
+  R3 table gemma31b alp plain 95th                                       l.429-434                    printed 0.967      old 0.967      new 0.957      CHANGES
+  R3 table gemma31b alp plain max                                        l.429-434                    printed 1.000      old 1.000      new 1.000      same
+  R3 table gemma31b alp implied 95th                                     l.429-434                    printed 0.866      old 0.866      new 0.863      CHANGES
+  R3 table gemma31b alp implied max                                      l.429-434                    printed 0.986      old 0.986      new 0.976      CHANGES
+  R3 table gemma31b na plain 95th                                        l.429-434                    printed 0.981      old 0.981      new 0.981      same
+  R3 table gemma31b na plain max                                         l.429-434                    printed 1.000      old 1.000      new 1.000      same
+  R3 table gemma31b na implied 95th                                      l.429-434                    printed 0.891      old 0.891      new 0.889      CHANGES
+  R3 table gemma31b na implied max                                       l.429-434                    printed 0.964      old 0.964      new 0.986      CHANGES
+  R3 table gemma26b alp plain 95th                                       l.429-434                    printed 0.932      old 0.932      new 0.918      CHANGES
+  R3 table gemma26b alp plain max                                        l.429-434                    printed 0.995      old 0.995      new 0.998      CHANGES
+  R3 table gemma26b alp implied 95th                                     l.429-434                    printed 0.759      old 0.759      new 0.748      CHANGES
+  R3 table gemma26b alp implied max                                      l.429-434                    printed 0.969      old 0.969      new 0.873      CHANGES
+  R3 table gemma26b na plain 95th                                        l.429-434                    printed 0.929      old 0.929      new 0.917      CHANGES
+  R3 table gemma26b na plain max                                         l.429-434                    printed 0.990      old 0.990      new 0.997      CHANGES
+  R3 table gemma26b na implied 95th                                      l.429-434                    printed 0.778      old 0.778      new 0.754      CHANGES
+  R3 table gemma26b na implied max                                       l.429-434                    printed 0.913      old 0.913      new 0.962      CHANGES
+  R3 table qwen3_8b alp plain 95th                                       l.429-434                    printed 0.686      old 0.686      new 0.689      CHANGES
+  R3 table qwen3_8b alp plain max                                        l.429-434                    printed 0.821      old 0.821      new 0.859      CHANGES
+  R3 table qwen3_8b alp implied 95th                                     l.429-434                    printed 0.648      old 0.648      new 0.634      CHANGES
+  R3 table qwen3_8b alp implied max                                      l.429-434                    printed 0.764      old 0.764      new 0.743      CHANGES
+  R3 table qwen3_8b na plain 95th                                        l.429-434                    printed 0.708      old 0.708      new 0.705      CHANGES
+  R3 table qwen3_8b na plain max                                         l.429-434                    printed 0.832      old 0.832      new 0.844      CHANGES
+  R3 table qwen3_8b na implied 95th                                      l.429-434                    printed 0.634      old 0.634      new 0.644      CHANGES
+  R3 table qwen3_8b na implied max                                       l.429-434                    printed 0.755      old 0.755      new 0.710      CHANGES
+  R3 Gemma plain 95ths range                                             l.439                        printed 0.93-0.98  old 0.93-0.98  new 0.92-0.98  CHANGES
+  R3 Gemma plain maxima range                                            l.439                        printed 0.99-1.00  old 0.99-1.00  new 1.00-1.00  CHANGES
+  Sec 3 31B alp implied both-fitted at/above (half-pair)                 l.210, l.789                 printed 30         old 30         new 28         CHANGES
+  Sec 3 31B alp implied both-norm-ratio at/above (half-pair)             l.210, l.789                 printed 35         old 35         new 28         CHANGES
+  R3 Qwen na plain: no random rotation reaches the real score (count, A) l.438                        printed 0          old 0          new 1          CHANGES
+  lower-bound vs 95th statements (l.438-439) that flip with the NEW 95th: none
+
+== DECISION per cell (rule in the header)
+  R1_gemma26b            -> NUMBER CHANGE; (b) Limit 9 forks random 95ths range (100 draws) | R1 26B random 95th (100 draws)
+  R1_gemma31b            -> NUMBER CHANGE; (b) Limit 9 forks random 95ths range (100 draws) | R1 31B random 95th (100 draws) | R1_gemma31b 1,000-draw rerun 95th
+  R1_qwen3_8b            -> NUMBER CHANGE; (b) Abstract Qwen 'at most' control 95th (rot vs 0.604, 0.562) | R1 Qwen </think> random 95th (100 draws) | R1_qwen3_8b 1,000-draw rerun 95th
+  R1_qwen3_8b_last       -> NUMBER CHANGE; (b) R1 Qwen seq[-1] random 95th (1,000 draws)
+  R3_gemma26b_alp        -> NUMBER CHANGE; (b) R3 Gemma plain 95ths range | R3 Gemma plain maxima range | R3 table gemma26b alp implied 95th | R3 table gemma26b alp implied max | R3 table gemma26b alp plain 95th | R3 table gemma26b alp plain max
+  R3_gemma26b_na         -> NUMBER CHANGE; (b) R3 Gemma plain 95ths range | R3 Gemma plain maxima range | R3 table gemma26b na implied 95th | R3 table gemma26b na implied max | R3 table gemma26b na plain 95th | R3 table gemma26b na plain max
+  R3_gemma31b_alp        -> NUMBER CHANGE; (b) R3 Gemma plain 95ths range | R3 Gemma plain maxima range | R3 table gemma31b alp implied 95th | R3 table gemma31b alp implied max | R3 table gemma31b alp plain 95th | Sec 3 31B alp implied both-fitted at/above (half-pair) | Sec 3 31B alp implied both-norm-ratio at/above (half-pair)
+  R3_gemma31b_na         -> NUMBER CHANGE; (b) R3 Gemma plain 95ths range | R3 Gemma plain maxima range | R3 table gemma31b na implied 95th | R3 table gemma31b na implied max
+  R3_qwen3_8b_alp        -> NUMBER CHANGE; (b) R3 table qwen3_8b alp implied 95th | R3 table qwen3_8b alp implied max | R3 table qwen3_8b alp plain 95th | R3 table qwen3_8b alp plain max
+  R3_qwen3_8b_na         -> NUMBER CHANGE; (b) R3 Qwen na plain: no random rotation reaches the real score (count, A) | R3 table qwen3_8b na implied 95th | R3 table qwen3_8b na implied max | R3 table qwen3_8b na plain 95th | R3 table qwen3_8b na plain max
+  printed values NOT REPRODUCED by these cells (another source; not judged): ["App B R1_gemma31b 'max of 20' (checked against max of first 20 draws)", "App B R1_gemma26b 'max of 20' (checked against max of first 20 draws)", "App B R1_qwen3_8b 'max of 20' (checked against max of first 20 draws)"]
+run time 3.4 s

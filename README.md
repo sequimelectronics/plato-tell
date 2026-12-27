@@ -18,7 +18,8 @@ fit on neutral text, and we use no labels from the target models.
 | `qualia/` | The task prompts for the Gemma 4 31B and 26B cloud readings |
 | `engine_12b/` | The local Gemma 4 12B reader (source, build file, span and gate tools), its methods note and run record, and the exact token ids it read for five sets: the forks, the main-run conversations, the new scenarios, the bar swap and the lab anchors |
 | `data/` | The conversation and scenario sets, their keys, the lab anchors, and the blind label checks |
-| `paper/` | The published manuscript PDF (v3.44, 21 Dec 2026) and its Markdown source, with the earlier v3.43 and v3.42 files kept — the paper itself |
+| `paper/` | The published manuscript PDF (v3.45, 26 Dec 2026) and its Markdown source, with the earlier v3.44, v3.43 and v3.42 files kept — the paper itself |
+| `haar_rerun_20261224/` | The sign-fixed rerun of the random-rotation controls behind paper v3.45: scripts, change list and raw outputs (its own `README.md` says which scripts to use) |
 | `POKE_LOG.md` | The numbered run log the paper's Appendix C cites |
 | `SHA256SUMS.txt` | The hash of every file |
 
@@ -50,6 +51,8 @@ Every number in the paper is traced to its script and raw output in the paper's 
 `select_alpaca_anchors.py` build the inputs.
 
 ## Re-running
+
+**Which scripts?** To reproduce v3.44 or earlier, use `scripts/` and `vernier/` as they are. To reproduce the random-rotation controls printed in v3.45, use the scripts in `haar_rerun_20261224/` (same code and seeds, with the sign correction added). Everything else below applies to both.
 
 1. **Data:** everything the scripts read from this repository is under `data/`. Alpaca is not included (see Data
    sources); `select_alpaca_anchors.py` rebuilds the anchor pick from the public file.

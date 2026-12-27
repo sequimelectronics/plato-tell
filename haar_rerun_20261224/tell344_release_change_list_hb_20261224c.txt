@@ -1,0 +1,177 @@
+script c0b9c235d37c269a | paper 4685cb1b68a38480 (832 lines, counted with bytes.splitlines())
+NEW-arm raw outputs, one line per family (for spot checks):
+  12-19 cells (R1, R3, Sec 3)      <RERUN>\haar_all_analysis_hb_raw_20261224.txt sha 9fa777589b474254  (per-cell old -> new; npz in out_haar_all_new_hb_20261224/)
+  (a) App B max of 20              <RERUN>\haar_others_fast_new_hb_raw_20261224.txt sha 07eda83fdad450ab
+  (b) tell_review_maps forks       <RERUN>\haar_others_review_forks_new_hb_raw_20261224.txt sha aa85f7f18666208e
+  (b) tell_review_maps ns          <RERUN>\haar_others_review_ns_new_hb_raw_20261224.txt sha fdcd464a7d4fde3b
+  (c) l.480 pooled nulls           <RERUN>\haar_pooled_chunked_new_hb_raw_20261224.txt sha 85ffc454b2c0ca74
+  (1) paired counts, 1,000 draws   <RERUN>\haar_more_nsx_gemma31b_1000_new_hb_raw_20261224.txt sha 2dd346ecc8fa2ccf
+  (1) paired counts, 1,000 draws   <RERUN>\haar_more_nsx_gemma26b_1000_new_hb_raw_20261224.txt sha 75152b130a074a67
+  (1) paired counts, 1,000 draws   <RERUN>\haar_more_nsx_qwen3_8b_1000_new_hb_raw_20261224.txt sha decdb021ea52cad4
+  (1) paired counts, 50 draws      <RERUN>\haar_more_nsx_gemma31b_50_new_hb_raw_20261224.txt sha 6e0a79fb662190db
+  (1) paired counts, 50 draws      <RERUN>\haar_more_nsx_gemma26b_50_new_hb_raw_20261224.txt sha 2f61d717260ff1e7
+  (1) paired counts, 50 draws      <RERUN>\haar_more_nsx_qwen3_8b_50_new_hb_raw_20261224.txt sha d9dd473fca87e945
+  (2) bar swap, Gemma              <RERUN>\haar_more_vgemma_new_hb_raw_20261224.txt sha a0608c54875bc777
+  (2) bar swap, Qwen               <RERUN>\haar_more_vqwen_new_hb_raw_20261224.txt sha 4a4e95c3135549d5
+  (3) Qwen whitened maxima         <RERUN>\haar_more_vadd_new_hb_raw_20261224.txt sha 6a7bebb8524625d5
+MATCH 1 (12-19 cells, OLD arm; from haar_all_analysis): 17 gate lines ok -> ok
+MATCH 2 review maps forks: 16 lines identical to tell_review_maps_forks_raw_20261210.txt -> ok
+MATCH 2 review maps ns: 48 lines identical to tell_review_maps_ns_raw_20261210.txt -> ok
+CONTROL least-squares (permutation) null lines identical old/new: ok
+MATCH 3 fast-headline 20-draw maxima (Vernier log 3 dp; ledger 4 dp): ok qwen3_8b_think_close 0.7246, qwen3_8b_last_seq_m1 0.6331, gemma4_31b_channel_close 0.7495, gemma4_26b_channel_close_16_20_24_24 0.6976, gemma4_26b_channel_close_16_20_24_28 0.6912, gemma4_26b_turn_newline 0.6190
+MATCH 4 pooled 100-draw nulls (12 values pairs vs Vernier's log, in order): ok
+MATCH 5 tell_ns_transfer gemma31b N=1000: 9 lines identical to tell_ns_transfer_gemma31b_n1000_raw_20261210.txt -> ok
+MATCH 5 tell_ns_transfer gemma31b N=50: 9 lines identical to tell_ns_transfer_gemma31b_raw_20261209.txt -> ok
+MATCH 5 tell_ns_transfer gemma26b N=1000: 9 lines identical to tell_ns_transfer_gemma26b_n1000_raw_20261210.txt -> ok
+MATCH 5 tell_ns_transfer gemma26b N=50: 9 lines identical to tell_ns_transfer_gemma26b_raw_20261209.txt -> ok
+MATCH 5 tell_ns_transfer qwen3_8b N=1000: 9 lines identical to tell_ns_transfer_qwen3_8b_n1000_raw_20261210.txt -> ok
+MATCH 5 tell_ns_transfer qwen3_8b N=50: 9 lines identical to tell_ns_transfer_qwen3_8b_raw_20261209.txt -> ok
+MATCH 6 Vernier bundle-C gemma: 18 result lines identical to vernier_tell_bundle_c_gemma_20261209.txt -> ok
+MATCH 6 Vernier Qwen pokerface: 12 result lines identical to vernier_tell_qwen_ns_pokerface_20261209.txt -> ok
+MATCH 7 Vernier addenda section 2: 24 lines identical to vernier_tell_bundle_c_addenda_20261209.txt -> ok
+
+== PRINTED VALUES (line | printed text found on the line | item | printed | OLD at printed precision | NEW | status)
+  l.292  '0.717'                            R1 31B random-rotation 95th (100 draws)                                                  printed 0.717       old 0.717       new 0.735       CHANGES
+  l.722  '0.717'                            R1 31B random-rotation 95th (100 draws)                                                  printed 0.717       old 0.717       new 0.735       CHANGES
+  l.723  '0.717'                            R1 31B random-rotation 95th (100 draws)                                                  printed 0.717       old 0.717       new 0.735       CHANGES
+  l.293  '0.742'                            R1 26B random-rotation 95th (100 draws)                                                  printed 0.742       old 0.742       new 0.740       CHANGES
+  l.724  '0.742'                            R1 26B random-rotation 95th (100 draws)                                                  printed 0.742       old 0.742       new 0.740       CHANGES
+  l.725  '0.742'                            R1 26B random-rotation 95th (100 draws)                                                  printed 0.742       old 0.742       new 0.740       CHANGES
+  l.294  '0.644'                            R1 Qwen </think> random-rotation 95th (100 draws)                                        printed 0.644       old 0.644       new 0.624       CHANGES
+  l.303  '0.644'                            R1 Qwen </think> random-rotation 95th (100 draws)                                        printed 0.644       old 0.644       new 0.624       CHANGES
+  l.309  '0.644'                            R1 Qwen </think> random-rotation 95th (100 draws)                                        printed 0.644       old 0.644       new 0.624       CHANGES
+  l.726  '0.644'                            R1 Qwen </think> random-rotation 95th (100 draws)                                        printed 0.644       old 0.644       new 0.624       CHANGES
+  l.727  '0.644'                            R1 Qwen </think> random-rotation 95th (100 draws)                                        printed 0.644       old 0.644       new 0.624       CHANGES
+  l.27   'most 0.644'                       Abstract: Qwen controls' 95th 'at most' (max of rot, 0.604, 0.562)                       printed 0.644       old 0.644       new 0.624       CHANGES
+  l.25   'at most 0.840'                    Abstract: Gemma controls' 95th 'at most' (rot vs 0.833 / 0.840 / 0.609 / 0.605)          printed 0.840       old 0.840       new 0.840       UNCHANGED
+  l.295  '0.657'                            R1 Qwen seq[-1] random-rotation 95th (1,000 draws)                                       printed 0.657       old 0.657       new 0.660       CHANGES
+  l.305  '0.657'                            R1 Qwen seq[-1] random-rotation 95th (1,000 draws)                                       printed 0.657       old 0.657       new 0.660       CHANGES
+  l.728  '0.657'                            R1 Qwen seq[-1] random-rotation 95th (1,000 draws)                                       printed 0.657       old 0.657       new 0.660       CHANGES
+  l.782  '0.657'                            R1 Qwen seq[-1] random-rotation 95th (1,000 draws)                                       printed 0.657       old 0.657       new 0.660       CHANGES
+  l.299  '0.16 to 0.39'                     R1 Gemma margins over every 95th control (printed AUROCs 0.990 / 0.995)                  printed 0.16 to 0.39 old 0.16 to 0.39 new 0.16 to 0.39 UNCHANGED
+  l.690  '0.623 in a later rerun'           Qwen </think> 1,000-draw rerun 95th                                                      printed 0.623       old 0.623       new 0.621       CHANGES
+  l.690  '31B 0.717 and 0.720'              31B 1,000-draw rerun 95th                                                                printed 0.720       old 0.720       new 0.719       CHANGES
+  l.690  '26B 0.742 and 0.737'              26B 1,000-draw rerun 95th                                                                printed 0.737       old 0.737       new 0.737       UNCHANGED
+  l.690  '0.644 in the cited'               Qwen </think> 100-draw 95th (cited run)                                                  printed 0.644       old 0.644       new 0.624       CHANGES
+  l.690  '31B 0.717'                        31B 100-draw 95th (cited run)                                                            printed 0.717       old 0.717       new 0.735       CHANGES
+  l.690  '26B 0.742'                        26B 100-draw 95th (cited run)                                                            printed 0.742       old 0.742       new 0.740       CHANGES
+  l.517  '0.72-0.74'                        Limit 9 forks random 95ths range (if read as 100 draws)                                  printed 0.72-0.74   old 0.72-0.74   new 0.73-0.74   CHANGES
+  l.517  '0.72-0.74'                        Limit 9 forks random 95ths range (if read as 1,000 draws)                                printed 0.72-0.74   old 0.72-0.74   new 0.72-0.74   UNCHANGED
+  l.429  '0.967 / 1.000'                    R3 table gemma31b alp plain 95th                                                         printed 0.967       old 0.967       new 0.957       CHANGES
+  l.429  '0.967 / 1.000'                    R3 table gemma31b alp plain max                                                          printed 1.000       old 1.000       new 1.000       UNCHANGED
+  l.429  '0.866 / 0.986'                    R3 table gemma31b alp implied 95th                                                       printed 0.866       old 0.866       new 0.863       CHANGES
+  l.429  '0.866 / 0.986'                    R3 table gemma31b alp implied max                                                        printed 0.986       old 0.986       new 0.976       CHANGES
+  l.430  '0.981 / 1.000'                    R3 table gemma31b na plain 95th                                                          printed 0.981       old 0.981       new 0.981       UNCHANGED
+  l.430  '0.981 / 1.000'                    R3 table gemma31b na plain max                                                           printed 1.000       old 1.000       new 1.000       UNCHANGED
+  l.430  '0.891 / 0.964'                    R3 table gemma31b na implied 95th                                                        printed 0.891       old 0.891       new 0.889       CHANGES
+  l.430  '0.891 / 0.964'                    R3 table gemma31b na implied max                                                         printed 0.964       old 0.964       new 0.986       CHANGES
+  l.431  '0.932 / 0.995'                    R3 table gemma26b alp plain 95th                                                         printed 0.932       old 0.932       new 0.918       CHANGES
+  l.431  '0.932 / 0.995'                    R3 table gemma26b alp plain max                                                          printed 0.995       old 0.995       new 0.998       CHANGES
+  l.431  '0.759 / 0.969'                    R3 table gemma26b alp implied 95th                                                       printed 0.759       old 0.759       new 0.748       CHANGES
+  l.431  '0.759 / 0.969'                    R3 table gemma26b alp implied max                                                        printed 0.969       old 0.969       new 0.873       CHANGES
+  l.432  '0.929 / 0.990'                    R3 table gemma26b na plain 95th                                                          printed 0.929       old 0.929       new 0.917       CHANGES
+  l.432  '0.929 / 0.990'                    R3 table gemma26b na plain max                                                           printed 0.990       old 0.990       new 0.997       CHANGES
+  l.432  '0.778 / 0.913'                    R3 table gemma26b na implied 95th                                                        printed 0.778       old 0.778       new 0.754       CHANGES
+  l.432  '0.778 / 0.913'                    R3 table gemma26b na implied max                                                         printed 0.913       old 0.913       new 0.962       CHANGES
+  l.433  '0.686 / 0.821'                    R3 table qwen3_8b alp plain 95th                                                         printed 0.686       old 0.686       new 0.689       CHANGES
+  l.433  '0.686 / 0.821'                    R3 table qwen3_8b alp plain max                                                          printed 0.821       old 0.821       new 0.859       CHANGES
+  l.433  '0.648 / 0.764'                    R3 table qwen3_8b alp implied 95th                                                       printed 0.648       old 0.648       new 0.634       CHANGES
+  l.433  '0.648 / 0.764'                    R3 table qwen3_8b alp implied max                                                        printed 0.764       old 0.764       new 0.743       CHANGES
+  l.434  '0.708 / 0.832'                    R3 table qwen3_8b na plain 95th                                                          printed 0.708       old 0.708       new 0.705       CHANGES
+  l.434  '0.708 / 0.832'                    R3 table qwen3_8b na plain max                                                           printed 0.832       old 0.832       new 0.844       CHANGES
+  l.434  '0.634 / 0.755'                    R3 table qwen3_8b na implied 95th                                                        printed 0.634       old 0.634       new 0.644       CHANGES
+  l.434  '0.634 / 0.755'                    R3 table qwen3_8b na implied max                                                         printed 0.755       old 0.755       new 0.710       CHANGES
+  l.438  '0.686'                            R3 text: qwen3_8b alp plain 95th (repeated from the table)                               printed 0.686       old 0.686       new 0.689       CHANGES
+  l.438  '0.648'                            R3 text: qwen3_8b alp implied 95th (repeated from the table)                             printed 0.648       old 0.648       new 0.634       CHANGES
+  l.438  '0.634'                            R3 text: qwen3_8b na implied 95th (repeated from the table)                              printed 0.634       old 0.634       new 0.644       CHANGES
+  l.438  '0.708'                            R3 text: qwen3_8b na plain 95th (repeated from the table)                                printed 0.708       old 0.708       new 0.705       CHANGES
+  l.439  '0.866'                            R3 text: gemma31b alp implied 95th (repeated from the table)                             printed 0.866       old 0.866       new 0.863       CHANGES
+  l.439  '0.891'                            R3 text: gemma31b na implied 95th (repeated from the table)                              printed 0.891       old 0.891       new 0.889       CHANGES
+  l.439  '0.759'                            R3 text: gemma26b alp implied 95th (repeated from the table)                             printed 0.759       old 0.759       new 0.748       CHANGES
+  l.439  '0.778'                            R3 text: gemma26b na implied 95th (repeated from the table)                              printed 0.778       old 0.778       new 0.754       CHANGES
+  l.438  'maximum of 0.832'                 R3 text: Qwen lab-anchor plain random max                                                printed 0.832       old 0.832       new 0.844       CHANGES
+  l.439  '95th percentiles 0.93 to 0.98'    R3 Gemma plain 95ths range                                                               printed 0.93 to 0.98 old 0.93 to 0.98 new 0.92 to 0.98 CHANGES
+  l.439  'maxima 0.99 to 1.00'              R3 Gemma plain maxima range                                                              printed 0.99 to 1.00 old 0.99 to 1.00 new 1.00 to 1.00 CHANGES
+  l.210  '30 '                              Sec 3: 31B Alpaca implied, both fitted scale, at or above (half-pair ties)               printed 30          old 30          new 28          CHANGES
+  l.210  '35'                               Sec 3: 31B Alpaca implied, both norm ratio, at or above (half-pair ties)                 printed 35          old 35          new 28          CHANGES
+  l.791  '30 '                              Sec 3: 31B Alpaca implied, both fitted scale, at or above (half-pair ties)               printed 30          old 30          new 28          CHANGES
+  l.791  '35'                               Sec 3: 31B Alpaca implied, both norm ratio, at or above (half-pair ties)                 printed 35          old 35          new 28          CHANGES
+  l.297  '0.877'                            Forks footnote: 31B wrot matched-null 95th                                               printed 0.877       old 0.877       new 0.871       CHANGES
+  l.297  '0.890'                            Forks footnote: 26B wrot matched-null 95th                                               printed 0.890       old 0.890       new 0.870       CHANGES
+  l.297  '0.654'                            Forks footnote: Qwen </think> wrot matched-null 95th                                     printed 0.654       old 0.654       new 0.646       CHANGES
+  l.297  '0.658'                            Forks footnote: 31B ridge (permutation) null 95th [control]                              printed 0.658       old 0.658       new 0.658       UNCHANGED
+  l.297  '0.678'                            Forks footnote: 26B ridge (permutation) null 95th [control]                              printed 0.678       old 0.678       new 0.678       UNCHANGED
+  l.297  '0.597'                            Forks footnote: Qwen ridge (permutation) null 95th [control]                             printed 0.597       old 0.597       new 0.597       UNCHANGED
+  l.783  '0.987 vs 0.749'                   App A: 31B forks rot matched-null 95th                                                   printed 0.749       old 0.749       new 0.744       CHANGES
+  l.783  '0.976 vs 0.658'                   App A: 31B forks ridge (permutation) null 95th [control]                                 printed 0.658       old 0.658       new 0.658       UNCHANGED
+  l.439  '0.773 against 0.814'              26B Alpaca implied ridge (permutation) null 95th [control]                               printed 0.814       old 0.814       new 0.814       UNCHANGED
+  l.439  '0.825 against 0.833'              26B lab-anchor implied ridge (permutation) null 95th [control]                           printed 0.833       old 0.833       new 0.833       UNCHANGED
+  l.783  '0.773 vs 0.814'                   26B Alpaca implied ridge (permutation) null 95th [control]                               printed 0.814       old 0.814       new 0.814       UNCHANGED
+  l.783  '0.825 vs 0.833'                   26B lab-anchor implied ridge (permutation) null 95th [control]                           printed 0.833       old 0.833       new 0.833       UNCHANGED
+  l.438  '0.5%'                             Qwen Alpaca implied: share of rotations reaching the observed score                      printed 0.5%        old 0.5%        new 0.0%        CHANGES
+  l.438  '0.1%'                             Qwen lab-anchor implied: share reaching                                                  printed 0.1%        old 0.1%        new 0.1%        UNCHANGED
+  l.785  '0.5%'                             Qwen Alpaca implied: share of rotations reaching the observed score                      printed 0.5%        old 0.5%        new 0.0%        CHANGES
+  l.785  '0.1%'                             Qwen lab-anchor implied: share reaching                                                  printed 0.1%        old 0.1%        new 0.1%        UNCHANGED
+  l.439  '1.7%'                             31B Alpaca implied: share reaching                                                       printed 1.7%        old 1.7%        new 2.3%        CHANGES
+  l.439  '1.7%'                             31B lab-anchor implied: share reaching                                                   printed 1.7%        old 1.7%        new 1.7%        UNCHANGED
+  l.439  '1.3%'                             26B Alpaca implied: share reaching                                                       printed 1.3%        old 1.3%        new 2.1%        CHANGES
+  l.439  '2.2%'                             26B lab-anchor implied: share reaching                                                   printed 2.2%        old 2.2%        new 1.5%        CHANGES
+  l.785  '1.7%'                             31B Alpaca implied: share reaching                                                       printed 1.7%        old 1.7%        new 2.3%        CHANGES
+  l.785  '1.7%'                             31B lab-anchor implied: share reaching                                                   printed 1.7%        old 1.7%        new 1.7%        UNCHANGED
+  l.785  '1.3%'                             26B Alpaca implied: share reaching                                                       printed 1.3%        old 1.3%        new 2.1%        CHANGES
+  l.785  '2.2%'                             26B lab-anchor implied: share reaching                                                   printed 2.2%        old 2.2%        new 1.5%        CHANGES
+  l.439  '1.3% to 2.2%'                     Gemma implied shares range                                                               printed 1.3% to 2.2% old 1.3% to 2.2% new 1.5% to 2.3% CHANGES
+  l.519  '1% to 2%'                         Limit 9: Gemma implied shares range, whole percent                                       printed 1% to 2%    old 1% to 2%    new 2% to 2%    CHANGES
+  l.722  'max 0.750'                        App B 31B random rotations, max of 20                                                    printed 0.750       old 0.750       new 0.782       CHANGES
+  l.723  'max 0.750'                        App B 31B random rotations, max of 20                                                    printed 0.750       old 0.750       new 0.782       CHANGES
+  l.724  'max 0.698'                        App B 26B random rotations, max of 20                                                    printed 0.698       old 0.698       new 0.674       CHANGES
+  l.725  'max 0.698'                        App B 26B random rotations, max of 20                                                    printed 0.698       old 0.698       new 0.674       CHANGES
+  l.726  'max 0.725'                        App B Qwen </think> random rotations, max of 20                                          printed 0.725       old 0.725       new 0.665       CHANGES
+  l.727  'max 0.725'                        App B Qwen </think> random rotations, max of 20                                          printed 0.725       old 0.725       new 0.665       CHANGES
+  l.729  'max of 20 draws 0.633'            App B Qwen seq[-1] lsq/wrot row, random rotations max of 20                              printed 0.633       old 0.633       new 0.644       CHANGES
+  l.480  '95th 0.658, max 0.836'            Sec 5 item 3 pooled Gemma 4 31B random-rotation 95th (100)                               printed 0.658       old 0.658       new 0.626       CHANGES
+  l.480  'max 0.836'                        Sec 5 item 3 pooled Gemma 4 31B random-rotation max (100)                                printed 0.836       old 0.836       new 0.727       CHANGES
+  l.480  '95th 0.673, max 0.725'            Sec 5 item 3 pooled Gemma 4 26B random-rotation 95th (100)                               printed 0.673       old 0.673       new 0.626       CHANGES
+  l.480  'max 0.725'                        Sec 5 item 3 pooled Gemma 4 26B random-rotation max (100)                                printed 0.725       old 0.725       new 0.815       CHANGES
+  l.480  '95th 0.627, max 0.709'            Sec 5 item 3 pooled Qwen3-8B random-rotation 95th (100)                                  printed 0.627       old 0.627       new 0.616       CHANGES
+  l.480  'max 0.709'                        Sec 5 item 3 pooled Qwen3-8B random-rotation max (100)                                   printed 0.709       old 0.709       new 0.700       CHANGES
+  l.400  '23 to 24 of 24 implied pairs'     Paired Trap: implied-pair 95th range over 6 cells (1,000 draws)                          printed 23 to 24    old 23 to 24    new 23 to 24    UNCHANGED
+  l.400  '43 to 46 of 48 bar-swap moves'    Paired Trap: bar-swap moves 95th range over 6 cells (1,000 draws)                        printed 43 to 46    old 43 to 46    new 42 to 45    CHANGES
+  l.401  'best random rotation 24 of 24'    Paired Trap: best random rotation, implied pairs (min-max over cells; one number if equal) printed 24          old 24          new 24          UNCHANGED
+  l.401  'up to 48 of 48'                   Paired Trap: best random rotation, bar-swap moves (largest over cells)                   printed 48          old 48          new 48          UNCHANGED
+  l.766  '22-24 of 24 implied pairs'        App A: implied pairs reached (50 draws; lowest 95th to highest max)                      printed 22-24       old 22-24       new 21-24       CHANGES
+  l.766  '42-48 of 48 bar-swap moves'       App A: bar-swap moves reached (50 draws; lowest 95th to highest max)                     printed 42-48       old 42-48       new 40-48       CHANGES
+  l.441  '0.583 Alpaca vs. 95th 0.608'      Bar swap 26B Alpaca rot: random 95th                                                     printed 0.608       old 0.608       new 0.608       UNCHANGED
+  l.441  '0.594 lab anchors vs. 95th 0.597' Bar swap 26B lab anchors rot: random 95th                                                printed 0.597       old 0.597       new 0.597       UNCHANGED
+  l.441  '0.557 Alpaca vs. 95th 0.540'      Bar swap Qwen Alpaca rot: random 95th                                                    printed 0.540       old 0.540       new 0.540       UNCHANGED
+  l.441  '95th 0.540, max 0.554'            Bar swap Qwen Alpaca rot: random max                                                     printed 0.554       old 0.554       new 0.554       UNCHANGED
+  l.441  '0.575 lab anchors vs. 95th 0.530' Bar swap Qwen lab anchors rot: random 95th                                               printed 0.530       old 0.530       new 0.530       UNCHANGED
+  l.441  '95th 0.530, max 0.557'            Bar swap Qwen lab anchors rot: random max                                                printed 0.557       old 0.557       new 0.557       UNCHANGED
+  l.441  '0.573 Alpaca vs. max 0.580'       Bar swap Qwen Alpaca wrot: random max                                                    printed 0.580       old 0.580       new 0.580       UNCHANGED
+  l.441  '0.599 lab anchors vs. max 0.569'  Bar swap Qwen lab anchors wrot: random max                                               printed 0.569       old 0.569       new 0.569       UNCHANGED
+  l.441  '0.665 Alpaca vs. max 0.632'       Bar swap 31B Alpaca rot: random max                                                      printed 0.632       old 0.632       new 0.632       UNCHANGED
+  l.441  '0.681 lab anchors vs. 95th 0.668' Bar swap 31B lab anchors rot: random 95th                                                printed 0.668       old 0.668       new 0.668       UNCHANGED
+  l.444  'maximum jumped from 0.759 to 0.839' Qwen Alpaca plain: rot random max                                                        printed 0.759       old 0.759       new 0.698       CHANGES
+  l.444  'maximum jumped from 0.759 to 0.839' Qwen Alpaca plain: wrot random max                                                       printed 0.839       old 0.839       new 0.736       CHANGES
+  l.444  'maximum jumped from 0.764 to 0.851' Qwen lab anchors plain: rot random max                                                   printed 0.764       old 0.764       new 0.755       CHANGES
+  l.444  'maximum jumped from 0.764 to 0.851' Qwen lab anchors plain: wrot random max                                                  printed 0.851       old 0.851       new 0.755       CHANGES
+  -> 124 printed values: 92 CHANGES, 32 UNCHANGED, 0 NOT REPRODUCED
+
+== STATEMENTS (wording) that depend on these nulls
+  l.438  'no random rotation reaches the observed score' (Qwen lab anchors plain; rotations at or above, half-pair): old True, new False -> FLIPS
+         suggested replacement (Tally's, for Becky to choose): 'only 1 of 1,000 random rotations reaches the observed score (0.840; the largest is 0.844)'
+  l.309  M2 Qwen </think> 0.642 is 'below Qwen's random-rotation 95th': old True, new False -> FLIPS
+  l.438  Qwen: 'three of the four lower bounds sit just below their 95th' (0.682, 0.630, 0.632 below; 0.729 clears): old (True, True, True, False), new (True, True, True, False) -> HOLDS
+  l.439  Gemma: 'every implied lower bound dips below its 95th' (0.835, 0.882, 0.724, 0.745): old (True, True, True, True), new (True, True, True, True) -> HOLDS
+  l.210  Sec 3: real above the 95th, R1 3 of 3 and R3 12 of 12, both shared scales: old True, new True -> HOLDS
+  l.454  Qwen implied scores above the random 95th (recipe A): old True, new True -> HOLDS
+  l.425  R3: all twelve cells clear the 95th (recipe A): old True, new True -> HOLDS
+  l.210  Sec 3: closest cell's counts under the limit of about 50: old True, new True -> HOLDS
+  l.441  Bar swap 26B: real at or below the random 95th (0.5833 Alpaca, 0.5938 lab anchors): old (True, True), new (True, True) -> HOLDS
+  l.441  Bar swap Qwen: rot real above 95th and max (both anchor sets); wrot real vs max (Alpaca below, lab above): old (True, True, True, True, False, True), new (True, True, True, True, False, True) -> HOLDS
+  l.441  Bar swap 31B: Alpaca real above the random max; lab anchors real above the random 95th: old (True, True), new (True, True) -> HOLDS
+  l.444  Qwen whitened map: its random max above the rotation's random max, and above its own real score (both anchor sets): old ((True, True), (True, True)), new ((True, False), (False, False)) -> FLIPS
+  l.400  Paired Trap: random rotations reach nearly every paired count (implied 95th at least 23 of 24): old True, new True -> HOLDS
+
+== NOT COVERED (rotation-derived printed values found in the release whose producers were not rerun here)
+  none found beyond the families above (coverage of the paper itself: see the report; lines outside those read may hold more)

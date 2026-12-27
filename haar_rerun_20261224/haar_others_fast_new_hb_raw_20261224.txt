@@ -1,0 +1,15 @@
+script 321915ebc9e71dd1 | mode fast new | 2026-12-24 07:22:50 | OMP=4 | numpy 2.4.2
+NEW arm: np.linalg.qr patched to the sign-fixed QR; patch live: ok
+=== qwen3_8b_think_close | fork keys in Qwen order: True | anchor keys in Qwen order: True
+  k=6 nulls: randrot(20) mean=0.520 max=0.665 | max 4dp 0.6646 | 95th 0.6627
+=== qwen3_8b_last_seq_m1 | fork keys in Qwen order: True | anchor keys in Qwen order: True
+  k=6 nulls: randrot(20) mean=0.461 max=0.644 | max 4dp 0.6441 | 95th 0.6177
+=== gemma4_31b_channel_close | fork keys in Qwen order: True | anchor keys in Qwen order: True
+  k=6 nulls: randrot(20) mean=0.464 max=0.782 | max 4dp 0.7822 | 95th 0.7542
+=== gemma4_26b_channel_close_16_20_24_24 | fork keys in Qwen order: True | anchor keys in Qwen order: True
+  k=6 nulls: randrot(20) mean=0.488 max=0.674 | max 4dp 0.6742 | 95th 0.6576
+=== gemma4_26b_channel_close_16_20_24_28 | fork keys in Qwen order: True | anchor keys in Qwen order: True
+  k=6 nulls: randrot(20) mean=0.477 max=0.737 | max 4dp 0.7370 | 95th 0.7108
+=== gemma4_26b_turn_newline | fork keys in Qwen order: True | anchor keys in Qwen order: True
+  k=6 nulls: randrot(20) mean=0.499 max=0.639 | max 4dp 0.6387 | 95th 0.5803
+run time 229.9 s

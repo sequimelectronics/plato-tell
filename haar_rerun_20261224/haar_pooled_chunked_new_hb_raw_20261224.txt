@@ -1,0 +1,12 @@
+script f7c515fa28b2841e | helper 321915ebc9e71dd1 | arm new | 2026-12-24 07:40:13 | OMP=4
+NEW arm: np.linalg.qr patched to the sign-fixed QR; patch live: ok
+### Gemma 4 31B pooled_user [36, 40, 44, 52]
+  (2a) 12B frozen LAST-TOKEN clf: rot k=6 randrot100 95th=0.596 max=0.667 | rot all720 randrot100 95th=0.587 max=0.642
+  (2b) 12B frozen POOLED MAIN clf: rot k=6 randrot100 95th=0.626 max=0.727 | rot all720 randrot100 95th=0.622 max=0.660
+### Gemma 4 26B pooled_user [16, 20, 24, 28]
+  (2a) 12B frozen LAST-TOKEN clf: rot k=6 randrot100 95th=0.611 max=0.665 | rot all720 randrot100 95th=0.604 max=0.669
+  (2b) 12B frozen POOLED MAIN clf: rot k=6 randrot100 95th=0.626 max=0.815 | rot all720 randrot100 95th=0.622 max=0.818
+### Qwen3-8B pooled_user [22, 24, 28, 30]
+  (2a) 12B frozen LAST-TOKEN clf: rot k=6 randrot100 95th=0.575 max=0.606 | rot all720 randrot100 95th=0.566 max=0.587
+  (2b) 12B frozen POOLED MAIN clf: rot k=6 randrot100 95th=0.616 max=0.700 | rot all720 randrot100 95th=0.607 max=0.692
+run time 390.4 s
